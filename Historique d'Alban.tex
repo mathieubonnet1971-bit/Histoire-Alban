@@ -1,32 +1,22 @@
+
 % !TeX program = xelatex
 % ============================================================
-% MEYRUEIS — au fil du temps
+% HISTOIRE D'ALBAN
 % Nouvelle édition corrigée et remise en page
 %
 % Document principal
-%
-% Document d'origine
-% https://www.calameo.com/read/00500001099e542e47fc5
 % ============================================================
 
 \documentclass[a4paper,11pt,twoside]{article}
 
 % ------------------------------------------------------------
-% Langue et typographie
+% 1. LANGUE ET TYPOGRAPHIE
 % ------------------------------------------------------------
 
 \usepackage[french]{babel}
 \usepackage{fontspec}
-\setmainfont{Latin Modern Roman}
 \usepackage[normalem]{ulem}
-
-\usepackage{fontspec}
-\usepackage{graphicx}
-\usepackage{lettrine}
 \usepackage{microtype}
-
-% Format A4 portrait
-
 
 % Police principale
 \setmainfont{TeX Gyre Pagella}
@@ -34,17 +24,21 @@
 % Police des titres
 \newfontfamily\titlefont{TeX Gyre Chorus}
 
-% Présentation générale
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
+% Polices complémentaires
+\newfontfamily\EBGaramond{EB Garamond 12 Regular}[
+    Numbers={OldStyle,Proportional}
+]
+\newfontfamily\Junicode{Junicode}
+\newfontfamily\CouvertureFont{Noto Serif}
 
 % Lettrines
+\usepackage{lettrine}
 \renewcommand{\LettrineFontHook}{}
 \setcounter{DefaultLines}{3}
 \renewcommand{\DefaultLoversize}{0.15}
 
 % ------------------------------------------------------------
-% Mise en page par défaut
+% 2. MISE EN PAGE
 % ------------------------------------------------------------
 
 \usepackage[
@@ -55,54 +49,137 @@
     right=1.70cm
 ]{geometry}
 
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{1em}
+
 % ------------------------------------------------------------
-% Table des matières
+% 3. COULEURS ET ÉLÉMENTS GRAPHIQUES
 % ------------------------------------------------------------
 
-\usepackage{tocloft}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[most]{tcolorbox}
 
-\renewcommand{\sectionmark}[1]{%
-  \markboth{\thesection\enspace–\enspace#1}{}%
+% ------------------------------------------------------------
+% 4. TABLEAUX ET MISE EN FORME
+% ------------------------------------------------------------
+
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{xspace}
+\usepackage{etoolbox}
+
+% Colonnes personnalisées
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Citation
+\newcommand{\citationblock}[1]{%
+    \begin{center}
+        \begin{minipage}{0.89\textwidth}
+            \itshape #1
+        \end{minipage}
+    \end{center}
 }
 
-\renewcommand{\subsectionmark}[1]{%
-  \markright{\thesubsection\enspace–\enspace#1}%
-}
+% ------------------------------------------------------------
+% 5. TITRES ET NIVEAUX DE SECTION
+% ------------------------------------------------------------
 
-% Points de conduite sur toutes les lignes
-\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
-\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
-
-% Densité des points
-\renewcommand{\cftdotsep}{1}
+\newfontfamily\sectionfont{TeX Gyre Heros}[
+    Scale=1.05,
+    BoldFont=TeX Gyre Heros Bold
+]
 
 \usepackage{titlesec}
 
-\renewcommand{\cftsecaftersnum}{\enspace–\enspace}
-\renewcommand{\cftsubsecaftersnum}{\enspace–\enspace}
-\renewcommand{\cftsubsubsecaftersnum}{\enspace\textperiodcentered\enspace}
+\setcounter{secnumdepth}{5}
+\setcounter{tocdepth}{5}
 
+% Section
+\titleformat{\section}
+    {\sectionfont\Large\bfseries}
+    {\thesection}
+    {0.6em}
+    {}
 
+% Sous-section
+\titleformat{\subsection}
+  {\sectionfont\large\bfseries}
+  {\thesubsection}
+  {0.6em}
+  {}
 
-% --- Espacement et retraits de la TDM ---
+% Sous-sous-section
+\titleformat{\subsubsection}
+    {\normalfont\normalsize\bfseries}
+    {\thesubsubsection\enspace\textperiodcentered\enspace}
+    {0pt}
+    {}
 
-% Sections
+% Paragraphes
+\titleformat{\paragraph}
+    {\normalfont\normalsize\bfseries}
+    {\theparagraph}
+    {1em}
+    {}
+
+\titlespacing*{\paragraph}
+    {0pt}
+    {3.25ex plus 1ex minus .2ex}
+    {1.5ex plus .2ex}
+
+\newcommand{\subsubsubsection}[1]{%
+    \paragraph{#1}
+}
+
+% Sous-paragraphes
+\titleformat{\subparagraph}
+    {\normalfont\normalsize\bfseries}
+    {\thesubparagraph}
+    {1em}
+    {}
+
+\titlespacing*{\subparagraph}
+    {0pt}
+    {3ex plus 1ex minus .2ex}
+    {1.2ex plus .2ex}
+
+\newcommand{\subsubsubsubsection}[1]{%
+    \subparagraph{#1}
+}
+
+% ------------------------------------------------------------
+% 6. TABLE DES MATIÈRES
+% ------------------------------------------------------------
+
+\usepackage{tocloft}
+
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftdotsep}{1}
+
+% Retraits et largeurs
 \setlength{\cftsecindent}{0pt}
 \setlength{\cftsecnumwidth}{3.2em}
 
-% Sous-sections
 \setlength{\cftsubsecindent}{1.2em}
 \setlength{\cftsubsecnumwidth}{3.5em}
 
-% Sous-sous-sections
 \setlength{\cftsubsubsecindent}{3.0em}
 \setlength{\cftsubsubsecnumwidth}{4.8em}
 
-% Séparateurs après les numéros
-\renewcommand{\cftsecaftersnum}{\enspace–\enspace}
-\renewcommand{\cftsubsecaftersnum}{\enspace–\enspace}
-\renewcommand{\cftsubsubsecaftersnum}{\enspace\textperiodcentered\enspace}
+% Séparateurs
+\renewcommand{\cftsecaftersnum}{\enspace--\enspace}
+\renewcommand{\cftsubsecaftersnum}{\enspace--\enspace}
+\renewcommand{\cftsubsubsecaftersnum}
+    {\enspace\textperiodcentered\enspace}
 
 % Espacement vertical
 \setlength{\cftbeforesecskip}{0.45em}
@@ -110,629 +187,219 @@
 \setlength{\cftbeforesubsubsecskip}{0pt}
 
 % ------------------------------------------------------------
-% Titres
-% ------------------------------------------------------------
-
-\titleformat{\section}
-  {\normalfont\Large\bfseries}
-  {\thesection\enspace–\enspace}
-  {0pt}
-  {}
-
-\titleformat{\subsection}
-  {\normalfont\large\bfseries}
-  {\thesubsection\enspace–\enspace}
-  {0pt}
-  {}
-
-\titleformat{\subsubsection}
-  {\normalfont\normalsize\bfseries}
-  {\thesubsubsection\enspace\textperiodcentered\enspace}
-  {0pt}
-  {}
-
-% ------------------------------------------------------------
-% Mise en page des pages
-% ------------------------------------------------------------
-
-% Page avec marges
-\newcommand{\pagenormale}{%
-    \newgeometry{
-        top=2.00cm,
-        bottom=2.00cm,
-        left=1.70cm,
-        right=1.70cm
-    }%
-}
-
-% Page pleine
-\newcommand{\pagepleine}{%
-    \newgeometry{
-        top=0cm,
-        bottom=0cm,
-        left=0cm,
-        right=0cm
-    }%
-}
-
-% Papier quadrillé type scolaire ancien
-\newcommand{\papierquadrille}{%
-  \begin{tikzpicture}[remember picture,overlay]
-    \draw[
-        gray!25,
-        line width=0.25pt,
-        step=5mm
-    ]
-      (current page.south west)
-      grid
-      (current page.north east);
-  \end{tikzpicture}%
-}
-
-% ------------------------------------------------------------
-% Paragraphes en subsubsubsection et subparagraph en subsubsubsubsection
-% ------------------------------------------------------------
-
-\usepackage{titlesec}
-
-\setcounter{secnumdepth}{4}
-\setcounter{tocdepth}{4}
-
-\titleformat{\paragraph}
-  {\normalfont\normalsize\bfseries}
-  {\theparagraph}
-  {1em}
-  {}
-
-\titlespacing*{\paragraph}
-  {0pt}
-  {3.25ex plus 1ex minus .2ex}
-  {1.5ex plus .2ex}
-
-\newcommand{\subsubsubsection}[1]{%
-  \paragraph{#1}
-}
-
-\setcounter{secnumdepth}{5}
-\setcounter{tocdepth}{5}
-
-\titleformat{\subparagraph}
-  {\normalfont\normalsize\bfseries}
-  {\thesubparagraph}
-  {1em}
-  {}
-
-\titlespacing*{\subparagraph}
-  {0pt}
-  {3ex plus 1ex minus .2ex}
-  {1.2ex plus .2ex}
-
-\newcommand{\subsubsubsubsection}[1]{%
-  \subparagraph{#1}
-}
-
-% ------------------------------------------------------------
-% Packages
-% ------------------------------------------------------------
-
-\usepackage{tikz}
-\usepackage{multicol}
-\usepackage{titlesec}
-\usepackage{array}
-\usepackage{tabularx}
-\usepackage{wrapfig}
-\usepackage{xspace}
-\usepackage{etoolbox}
-\usepackage{qrcode}
-\usepackage{bigfoot}
-\DeclareNewFootnote{default}
-\setlength{\skip\footinsdefault}{0pt}
-\interfootnotelinepenalty=10000
-
-% ------------------------------------------------------------
-% Typographie
-% ------------------------------------------------------------
-
-%\usepackage{lmodern}
-\usepackage{microtype}
-
-\newfontfamily\EBGaramond{EB Garamond 12 Regular}[
-    Numbers={OldStyle,Proportional}
-]
-
-\newfontfamily\Junicode{Junicode}
-
-% ------------------------------------------------------------
-% PDF
+% 8. DOCUMENTS ET RESSOURCES
 % ------------------------------------------------------------
 
 \usepackage{pdfpages}
-
-% ------------------------------------------------------------
-% Images
-% ------------------------------------------------------------
-
-\usepackage{graphicx}
-
-% ------------------------------------------------------------
-% Mise en forme
-% ------------------------------------------------------------
-
-\usepackage{enumitem}
-\usepackage{xcolor}
-\usepackage{tcolorbox}
-\usepackage{float}
-
-% Colonnes personnalisées pour les tableaux
-\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
-\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-
-\newcommand{\citationblock}[1]{%
-    \begin{center}
-      \begin{minipage}{0.89\textwidth}
-      \itshape #1
-      \end{minipage}
-    \end {center}
-}
-
+\usepackage{qrcode}
 \usepackage{afterpage}
-\newcommand\myemptypage{%
+
+\newcommand{\myemptypage}{%
     \null
     \thispagestyle{empty}
     \addtocounter{page}{-1}
     \newpage
 }
-% ------------------------------------------------------------
-% Réglages généraux
-% ------------------------------------------------------------
-
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.45em}
-\setlength{\emergencystretch}{1em}
 
 % ------------------------------------------------------------
-% Informations du document
+% 9. HYPERLIENS
 % ------------------------------------------------------------
 
-\newfontfamily\CouvertureFont{Noto Serif}
+\usepackage[hidelinks]{hyperref}
 
-\newcommand{\Titre}{MEYRUEIS}
-\newcommand{\SousTitre}{au fil du temps...}
-\newcommand{\Edition}{Documents rassemblés en 2006\\par Paul Loupiac,\\complétés en 2008\\---\\Nouvelle édition annotée\\et remise en page de 2026}
-\newcommand{\Infos}{Ce document a été compilé en LaTeX en 2026\\Les images ont été recrées à l'aide de systèmes génératifs\\Pour la version orginale, merci de vous reporter à:\\\DocumentOriginalURL}
-\newcommand{\Auteur}{Paul Loupiac}
-\newcommand{\Dates}{1622 - 2000}
+% ------------------------------------------------------------
+% 10. COULEURS ET BANDEAUX DES TITRES
+% ------------------------------------------------------------
+
+% Ces fichiers utilisent xcolor, TikZ et tcolorbox.
+% Ils doivent donc être chargés après les packages.
+
+\input{imgs-titres/cmd}
+\input{imgs-titres/dessins}
+
+% ------------------------------------------------------------
+% 11. INFORMATIONS DU DOCUMENT
+% ------------------------------------------------------------
+
+\newcommand{\Titre}{HISTOIRE D'ALBAN}
+\newcommand{\SousTitre}{}
+\newcommand{\Edition}{Nouvelle édition corrigée et remise en page}
+\newcommand{\Auteur}{}
+\newcommand{\Dates}{}
 \newcommand{\edition}{Édition 1.0.0}
 
-\newcommand{\DocumentOriginalURL}{https://www.calameo.com/read/00500001099e542e47fc5}
-\newcommand{\ThisDocumentURL}{https://matlecurieux.fr/wp-content/uploads/2026/11/Meyrueis_au-fil-du-temps.pdf}
-\newcommand{\ThisDocumentQR}{
-    \href{\ThisDocumentURL}{%
-          \textbf{Téléchargez ce document au format PDF}
-        }
-}
-\newcommand{\DocumentOriginalQR}{
-\href{\DocumentOriginalURL}{%
-      \textbf{Consultez le document original}
-    }
-}
+\newcommand{\DocumentOriginalURL}{}
+\newcommand{\ThisDocumentURL}{}
 \newcommand{\myemail}{contact@matlecurieux.fr}
 
-% ------------------------------------------------------------
-% Pagination
-% ------------------------------------------------------------
-
-\pagestyle{plain}
-
-% ------------------------------------------------
-% Sections avec date facultative
-% ------------------------------------------------
-
-\usepackage{etoolbox}
-
-\newcommand{\sectiondate}[2]{%
-    \ifstrempty{#2}{%
-        \section{#1}%
-        \markboth{#1}{}%
-    }{%
-        \section[#1 --- #2]{#1}%
-        \markboth{#1}{#2}%
+\newcommand{\ThisDocumentQR}{%
+    \href{\ThisDocumentURL}{%
+        \textbf{Téléchargez ce document au format PDF}%
     }%
 }
 
-%\newcommand{\sectiondate}[2]{%
-%    \section[#1\if\relax\detokenize{#2}\relax\else\ --- #2\fi]{#1}%
-%    \markboth{#1}{#2}%
-%}
-
-\newcommand{\subsectionheader}[1]{%
-    \subsection{#1}%
-    \markright{#1}%
+\newcommand{\DocumentOriginalQR}{%
+    \href{\DocumentOriginalURL}{%
+        \textbf{Consultez le document original}%
+    }%
 }
 
-
-% ------------------------------------------------
-% En-têtes et pieds de page
-% ------------------------------------------------
+% ------------------------------------------------------------
+% 12. EN-TÊTES ET PIEDS DE PAGE
+% ------------------------------------------------------------
 
 \usepackage{fancyhdr}
 
 \pagestyle{fancy}
-
 \fancyhf{}
 
 % Pages impaires
 \fancyhead[LO]{%
-  \parbox[b]{0.47\textwidth}{\raggedright\small
-    \nouppercase{\leftmark}}%
+    \parbox[b]{0.47\textwidth}{\raggedright\small
+        \nouppercase{\leftmark}}%
 }
 \fancyhead[RO]{%
-  \parbox[b]{0.47\textwidth}{\raggedleft\small
-    \nouppercase{\rightmark}}%
+    \parbox[b]{0.47\textwidth}{\raggedleft\small
+        \nouppercase{\rightmark}}%
 }
-\fancyfoot[LO]{Paul Loupiac}
+
+\fancyfoot[LO]{Histoire d'Alban}
 \fancyfoot[RO]{\thepage}
 
 % Pages paires
 \fancyhead[LE]{%
-  \parbox[b]{0.47\textwidth}{\raggedright\small
-    \nouppercase{\rightmark}}%
+    \parbox[b]{0.47\textwidth}{\raggedright\small
+        \nouppercase{\rightmark}}%
 }
 \fancyhead[RE]{%
-  \parbox[b]{0.47\textwidth}{\raggedleft\small
-    \nouppercase{\leftmark}}%
+    \parbox[b]{0.47\textwidth}{\raggedleft\small
+        \nouppercase{\leftmark}}%
 }
-\fancyfoot[LE]{\thepage}
-\fancyfoot[RE]{Paul Loupiac}
 
-% Liserés
+\fancyfoot[LE]{\thepage}
+\fancyfoot[RE]{Histoire d'Alban}
+
+% Filets
 \renewcommand{\headrule}{%
-  {\color{gray!55}\hrule width\headwidth height 0.25pt}%
+    {\color{gray!55}\hrule width\headwidth height 0.25pt}%
 }
 \renewcommand{\footrule}{%
-  {\color{gray!55}\hrule width\headwidth height 0.25pt}%
+    {\color{gray!55}\hrule width\headwidth height 0.25pt}%
 }
 
 \setlength{\headheight}{14pt}
 
-% ------------------------------------------------
-% Footnotes
-% ------------------------------------------------
 
-\newcommand{\minifootnote}[1]{%
-  \footnotemark
-  \footnotetext{#1}%
-}
+% Index et glossaire
 
-% ============================================================
-% DOCUMENT
-% ============================================================
+\usepackage{imakeidx}
+
+\makeindex[name=toponymes,title=Index des toponymes]
+\makeindex[name=patronymes,title=Index des patronymes]
+
+% ------------------------------------------------------------
+% FIN DU PRÉAMBULE
+% ------------------------------------------------------------
 
 \begin{document}
-
 
 % ==============================
 % DÉBUT DU LIVRE
 % ==============================
 
-\pagenumbering{arabic}
-%\setcounter{page}{1}
+% --- Table des matières ---
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
 
-
-% ------------------------------------------------------------
-% Pages préliminaires
-% ------------------------------------------------------------
-
-\pagenumbering{gobble}
-
+% --- Début du document ---
 \pagenumbering{arabic}
 
-
-% ------------------------------------------------------------
-% Première de couverture : A4 pleine page
-% ------------------------------------------------------------
-\pagepleine
-
-%\input{pages/001-première-de-couverture}
-%\includepdf{pdf/001.pdf}
-%\clearpage
-%\newpage
-
-% ------------------------------------------------------------
-% Retour au format du livre : A4 avec marges
-% ------------------------------------------------------------
-\pagenormale
-
-%\input{pages/002-page de garde}
-%\clearpage
-
-%\input{pages/003-toc}
-%\clearpage
-
-% La première page numérotée du document original est la page 1.
-\pagenumbering{arabic}
 \setcounter{page}{1}
 
-\input{pages/001}
-\clearpage
-
-\input{pages/002}
-\clearpage
-
-\input{pages/003}
-\clearpage
-
-\input{pages/004}
-\clearpage
-
-\input{pages/005}
-\clearpage
-
-\input{pages/006}
-\clearpage
-
-\input{pages/007}
-\clearpage
-
-\input{pages/008}
-\clearpage
-
-\input{pages/009}
-\clearpage
-
-\input{pages/010}
-\clearpage
-
-\input{pages/011}
-\clearpage
-
-\input{pages/012}
-\clearpage
-
-\input{pages/013}
-\clearpage
-
-\input{pages/014}
-\clearpage
-
-\input{pages/015}
-\clearpage
-
-\input{pages/016}
-\clearpage
-
-\input{pages/017}
-\clearpage
-
-\input{pages/018}
-\clearpage
-
-\input{pages/019}
-\clearpage
-
-\input{pages/020}
-\clearpage
-
-\input{pages/021}
-\clearpage
-
-\input{pages/022}
-\clearpage
-
-\input{pages/023}
-\clearpage
-
-\input{pages/024}
-\clearpage
-
-\input{pages/025}
-\clearpage
-
-\input{pages/026}
-\clearpage
-
-\input{pages/027}
-\clearpage
-
-\input{pages/028}
-\clearpage
-
-\input{pages/029}
-\clearpage
-
-\input{pages/030}
-\clearpage
-
-\input{pages/031}
-\clearpage
-
-\input{pages/032}
-\clearpage
-
-\input{pages/033}
-\clearpage
-
-\input{pages/034}
-\clearpage
-
-\input{pages/035}
-\clearpage
-
-\input{pages/036}
-\clearpage
+\input{chapitres/001}
 
-\input{pages/037}
-\clearpage
-
-\input{pages/038}
-\clearpage
-
-\input{pages/039}
-\clearpage
-
-\input{pages/040}
-\clearpage
-
-\input{pages/041}
-\clearpage
-
-\input{pages/042}
-\clearpage
-
-\input{pages/043}
-\clearpage
-
-\input{pages/044}
-\clearpage
-
-\input{pages/045}
-\clearpage
+\input{chapitres/002}
 
-\input{pages/046}
-\clearpage
-
-\input{pages/047}
-\clearpage
-
-\input{pages/048}
-\clearpage
-
-\input{pages/049}
-\clearpage
-
-\input{pages/050}
-\clearpage
+\input{chapitres/003}
 
-\input{pages/051}
-\clearpage
-
-\input{pages/052}
-\clearpage
-
-\input{pages/053}
-\clearpage
-
-\input{pages/054}
-\clearpage
-
-\input{pages/055}
-\clearpage
+\input{chapitres/004}
 
-\input{pages/056}
-\clearpage
+\input{chapitres/005}
 
-\input{pages/057}
-\clearpage
+\input{chapitres/008}
 
-\input{pages/058}
-\clearpage
+\input{chapitres/009}
 
-\input{pages/059}
-\clearpage
+\input{chapitres/012}
 
-\input{pages/060}
-\clearpage
+\input{chapitres/014}
 
-\input{pages/061}
-\clearpage
+\input{chapitres/018}
 
-\input{pages/062}
-\clearpage
+\input{chapitres/025}
 
-\input{pages/063}
-\clearpage
+\input{chapitres/027}
 
-\input{pages/064}
-\clearpage
+\input{chapitres/029}
 
-\input{pages/065}
-\clearpage
+\input{chapitres/031}
 
-\input{pages/066}
-\clearpage
+\input{chapitres/036}
 
-\input{pages/067}
-\clearpage
+\input{chapitres/041}
 
-\input{pages/068}
-\clearpage
+\input{chapitres/043}
 
-\input{pages/069}
-\clearpage
+\input{chapitres/045}
 
-\input{pages/070}
-\clearpage
+\input{chapitres/048}
 
-\input{pages/071}
-\clearpage
+\input{chapitres/050}
 
-\input{pages/072}
-\clearpage
+\input{chapitres/053}
 
-\input{pages/073}
-\clearpage
+\input{chapitres/055}
 
-\input{pages/074}
-\clearpage
+\input{chapitres/060}
 
-\input{pages/075}
-\clearpage
+\input{chapitres/062}
 
-\input{pages/076}
-\clearpage
+\input{chapitres/064}
 
-\input{pages/077}
-\clearpage
+\input{chapitres/066}
 
-\input{pages/078}
-\clearpage
+\input{chapitres/074}
 
-\input{pages/079}
-\clearpage
+\input{chapitres/078}
 
-\input{pages/080}
-\clearpage
+\input{chapitres/081}
 
-\input{pages/081}
-\clearpage
+\input{chapitres/083}
 
-\input{pages/082}
-\clearpage
+\input{chapitres/085}
 
-\input{pages/083}
-\clearpage
+\input{chapitres/087}
 
-\input{pages/084}
-\clearpage
+\input{chapitres/094}
 
-\input{pages/085}
-\clearpage
+\input{chapitres/098}
 
-\input{pages/086}
-\clearpage
+\input{chapitres/099}
 
-\input{pages/087}
-\clearpage
+\input{chapitres/101}
 
-\input{pages/088}
-\clearpage
 
-\input{pages/089}
 \clearpage
 
-\input{pages/090}
-\clearpage
+\printindex[toponymes]
 
-\input{pages/091}
 \clearpage
 
-\input{pages/092}
-\clearpage
+\printindex[patronymes]
 
-\input{pages/093}
-\clearpage
 
-%\input{pages/028-quatrième-de-couverture}
+%\input{chapitres/028-quatrième-de-couverture}
 %\clearpage
 
 \end{document}
