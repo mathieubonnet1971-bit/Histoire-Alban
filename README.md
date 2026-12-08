@@ -1,5 +1,6 @@
 xelatex -synctex=1 -interaction=nonstopmode Histoire-Alban.tex
 
+
 Alban\index[toponymes]{Alban}
 
 Jean de X\index[patronymes]{X, Jean de}
