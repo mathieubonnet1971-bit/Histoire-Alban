@@ -2,11 +2,21 @@
 % BANDEAUX DE TITRES DE SECTION
 % ------------------------------------------------
 
-\definecolor{bandeauFond}{RGB}{244,244,242}
-\definecolor{bandeauContour}{RGB}{95,95,95}
-\definecolor{bandeauDessin}{RGB}{105,105,105}
+%\definecolor{bandeauFond}{RGB}{244,244,242}
+%\definecolor{bandeauContour}{RGB}{95,95,95}
+%\definecolor{bandeauDessin}{RGB}{105,105,105}
+
+
+% Palette parchemin et sépia
+\definecolor{bandeauFond}{RGB}{248,232,197}
+\definecolor{bandeauContour}{RGB}{117,69,31}
+\definecolor{bandeauDessin}{RGB}{75,43,22}
+\definecolor{bandeauTexte}{RGB}{75,43,22}
+
 
 \newcommand{\sectionbanner}[3]{%
+    % Redéfinit le comportement avant chaque \section
+    \Needspace{10\baselineskip}%
     \setcounter{section}{\numexpr#1-1\relax}
     \refstepcounter{section}
     \phantomsection
@@ -32,7 +42,7 @@
     ]
     \noindent
     \begin{minipage}[c]{0.80\linewidth}
-        {\Large\bfseries #1 -- #2}
+        {\color{bandeauTexte}\Large\bfseries #1 -- #2}
     \end{minipage}
     \hfill
     \begin{minipage}[c]{0.15\linewidth}
@@ -45,6 +55,7 @@
 % Ancien titre
 
 \newcommand{\ancienTitre}[1]{%
+    % \Needspace{8\baselineskip}
   \par
   {\small\itshape\color{gray}#1\par}
   \vspace{2mm}
