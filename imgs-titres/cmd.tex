@@ -12,6 +12,7 @@
 \definecolor{bandeauContour}{RGB}{117,69,31}
 \definecolor{bandeauDessin}{RGB}{75,43,22}
 \definecolor{bandeauTexte}{RGB}{75,43,22}
+\definecolor{ancienTitreTexte}{RGB}{145,105,68}
 
 
 \newcommand{\sectionbanner}[3]{%
@@ -52,12 +53,56 @@
     \end{tcolorbox}
 }
 
+
+% Bandeau illustré sur fond parchemin
+\newcommand{\sectionbannerII}[3]{%
+    \Needspace{10\baselineskip}%
+    \setcounter{section}{\numexpr#1-1\relax}%
+    \refstepcounter{section}%
+    \phantomsection
+    \markboth{#1 -- #2}{#1 -- #2}%
+    \addcontentsline{toc}{section}{%
+        \protect\numberline{#1}#2%
+    }%
+
+    \begin{center}
+    \begin{tikzpicture}
+        \node[
+            inner sep=0pt,
+            anchor=south west
+        ] (fond) at (0,0) {%
+            \includegraphics[
+                width=\dimexpr\textwidth+2pt\relax,
+                height=3.35cm
+            ]{imgs-titres/bandeau-parchemin.png}%
+        };
+
+        \node[
+            anchor=west,
+            inner sep=0pt
+        ] at ([xshift=0.28cm]fond.west) {%
+            \ \ \color{bandeauTexte}\Large\bfseries
+            #1 -- #2
+        };
+
+        \node[
+            anchor=east,
+            inner sep=0pt
+        ] at ([xshift=-0.35cm]fond.east) {%
+            #3
+        };
+    \end{tikzpicture}
+    \end{center}
+    \vspace{-10mm}
+}
+
+
 % Ancien titre
 
 \newcommand{\ancienTitre}[1]{%
     % \Needspace{8\baselineskip}
   \par
-  {\small\itshape\color{gray}#1\par}
+  {\small\itshape\color{ancienTitreTexte}#1\par}
   \vspace{2mm}
 }
 

@@ -53,6 +53,17 @@
 \setlength{\parskip}{0.45em}
 \setlength{\emergencystretch}{1em}
 
+% Filet des notes de bas de page
+\renewcommand{\footnoterule}{%
+    \kern -3pt
+    \hbox to \columnwidth{%
+        \hfill
+        {\color{bandeauContour}\rule{0.40\columnwidth}{0.35pt}}%
+        \hfill
+    }%
+    \kern 2.6pt
+}
+
 % ------------------------------------------------------------
 % 3. COULEURS ET ÉLÉMENTS GRAPHIQUES
 % ------------------------------------------------------------
