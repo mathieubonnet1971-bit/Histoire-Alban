@@ -1,0 +1,89 @@
+titre: "Glossaire du chapitre 11 — Alban au XIIIe siècle : hommes et terroirs"
+langue: "fr"
+entrees:
+  - terme: "Servage"
+    definition: "Condition juridique et sociale de dépendance d'un paysan envers un seigneur, dont les formes et les obligations varient selon les lieux et les périodes."
+    domaine: "Histoire sociale médiévale"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Le chapitre présente une interprétation générale du servage ; les droits et contraintes décrits doivent être replacés dans leur contexte local et documentaire."
+
+  - terme: "Serf"
+    definition: "Personne soumise au servage et liée juridiquement à une seigneurie ou à un domaine, selon des modalités variables."
+    domaine: "Histoire sociale médiévale"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Ne pas assimiler automatiquement le serf à un esclave ; éviter toutefois de généraliser les droits décrits dans le texte à tous les serfs."
+
+  - terme: "Tenancier"
+    definition: "Personne qui détient et exploite une terre en vertu d'un titre ou d'une tenure, en contrepartie d'obligations éventuelles envers le seigneur."
+    domaine: "Histoire rurale et foncière"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Le chapitre oppose le tenancier libre au serf ; la portée exacte de cette opposition dépend du contexte juridique."
+
+  - terme: "Tenure"
+    definition: "Bien foncier détenu et exploité par un tenancier, selon des conditions définies par le droit ou les usages."
+    domaine: "Histoire rurale et foncière"
+    chapitres: [11]
+    statut: "provisoire"
+
+  - terme: "Redevance"
+    definition: "Paiement en argent, en nature ou prestation dû au titre d'une terre, d'un droit ou d'une obligation."
+    domaine: "Histoire économique et sociale"
+    chapitres: [11]
+    statut: "provisoire"
+
+  - terme: "Droit d'aînesse"
+    definition: "Règle successorale donnant à l'aîné, selon les systèmes juridiques concernés, une place ou une part privilégiée dans la transmission du patrimoine."
+    domaine: "Histoire du droit et de la famille"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Les modalités de l'aînesse varient selon les régions, les époques et la nature des biens."
+
+  - terme: "Cadastre"
+    definition: "Document ou ensemble de documents décrivant les propriétés foncières d'un territoire, notamment pour leur identification et leur imposition."
+    domaine: "Histoire foncière et fiscale"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Le chapitre mentionne un cadastre daté de 1598 ; vérifier la nature exacte du document et son vocabulaire."
+
+  - terme: "Masage"
+    definition: "Terme ancien ou régional désignant un groupe de maisons, un hameau ou un ensemble d'habitations rurales."
+    domaine: "Toponymie et habitat rural"
+    chapitres: [11]
+    statut: "a_verifier"
+    remarque: "Le sens précis dans l'expression « masage de Jouven » reste à confirmer dans les sources locales."
+
+  - terme: "Remploi"
+    definition: "Réutilisation, dans une construction nouvelle ou remaniée, d'un élément provenant d'un édifice antérieur."
+    domaine: "Archéologie et architecture"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "Le chapitre signale deux chapiteaux romans replacés dans l'encadrement du portail actuel de l'église."
+
+  - terme: "Chapiteau"
+    definition: "Partie supérieure d'une colonne ou d'un pilier, qui assure la transition avec l'élément qu'elle supporte et peut recevoir un décor sculpté."
+    domaine: "Architecture"
+    chapitres: [11]
+    statut: "provisoire"
+
+  - terme: "Roman (art roman)"
+    definition: "Style artistique et architectural développé en Europe occidentale principalement aux XIe et XIIe siècles, avec des prolongements régionaux."
+    domaine: "Histoire de l'art"
+    chapitres: [11]
+    statut: "provisoire"
+
+  - terme: "Servage récalcitrant"
+    definition: "Expression utilisée dans le chapitre pour désigner les serfs qui auraient refusé de renoncer à leur condition lors des mesures visant à mettre fin au servage."
+    domaine: "Histoire sociale médiévale"
+    chapitres: [11]
+    statut: "a_verifier"
+    remarque: "Vérifier si l'expression est attestée dans les sources historiques ou s'il s'agit d'une formulation propre à l'auteur."
+
+  - terme: "Occitan"
+    definition: "Langue romane parlée dans le sud de la France et dans plusieurs régions voisines ; le texte reproduit un extrait présenté comme étant en langue d'oc."
+    domaine: "Langue et culture"
+    chapitres: [11]
+    statut: "provisoire"
+    remarque: "La transcription et la traduction de l'acte de 1249 doivent être confrontées à l'original si celui-ci est consultable."

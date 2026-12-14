@@ -1,0 +1,89 @@
+titre: "Glossaire du chapitre 7 — Histoire d'Alban"
+langue: "fr"
+entrees:
+  - terme: "Hospitaliers"
+    definition: "Membres de l'ordre de Saint-Jean de Jérusalem, ordre religieux qui prit également une fonction militaire."
+    domaine: "Histoire religieuse et militaire"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "Définition générale ; à distinguer des Templiers."
+
+  - terme: "Templiers"
+    definition: "Membres de l'ordre du Temple, ordre religieux et militaire fondé au début du XIIe siècle."
+    domaine: "Histoire religieuse et militaire"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "Définition générale."
+
+  - terme: "Chanoine"
+    definition: "Clerc membre d'un chapitre, généralement attaché à une église cathédrale ou collégiale."
+    domaine: "Vocabulaire ecclésiastique"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "Le sens précis dépend de l'institution évoquée dans le passage."
+
+  - terme: "Prévôt"
+    definition: "Titulaire d'une fonction de direction, d'administration ou de justice ; le sens varie selon l'époque et l'institution."
+    domaine: "Histoire institutionnelle"
+    chapitres: [7]
+    statut: "a_verifier"
+    remarque: "Préciser la fonction exacte du prévôt de Vieux dans le contexte du texte."
+
+  - terme: "Commandeur"
+    definition: "Responsable d'une commanderie, établissement et ensemble de biens dépendant d'un ordre religieux ou militaire."
+    domaine: "Histoire religieuse et militaire"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "La nature et l'étendue des responsabilités peuvent varier selon l'ordre et la période."
+
+  - terme: "Compoix"
+    definition: "Registre ancien servant notamment à décrire et à évaluer les biens imposables d'une communauté, en vue de la répartition de l'impôt."
+    domaine: "Histoire fiscale"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "Terme particulièrement employé dans le Midi."
+
+  - terme: "Redevance"
+    definition: "Somme d'argent ou prestation due en contrepartie d'un droit, d'une concession ou d'une obligation."
+    domaine: "Histoire économique et sociale"
+    chapitres: [7]
+    statut: "provisoire"
+
+  - terme: "Écu"
+    definition: "Support héraldique en forme de bouclier sur lequel sont représentées des armoiries ; le mot peut aussi désigner les armoiries elles-mêmes."
+    domaine: "Héraldique"
+    chapitres: [7]
+    statut: "provisoire"
+
+  - terme: "Margelle"
+    definition: "Bordure construite autour de l'ouverture d'un puits ou d'une fontaine."
+    domaine: "Architecture et patrimoine"
+    chapitres: [7]
+    statut: "provisoire"
+
+  - terme: "Indulgence"
+    definition: "Dans la doctrine catholique, remise de la peine temporelle due pour des péchés dont la faute a été pardonnée."
+    domaine: "Vocabulaire religieux"
+    chapitres: [7]
+    statut: "provisoire"
+    remarque: "La mention d'indulgences accordées en 1290 dans le chapitre doit être vérifiée séparément."
+
+  - terme: "Pèlerinage"
+    definition: "Voyage effectué vers un lieu considéré comme sacré ou particulièrement important pour la dévotion."
+    domaine: "Vocabulaire religieux"
+    chapitres: [7]
+    statut: "provisoire"
+
+  - terme: "Croix de Malte"
+    definition: "Emblème associé à l'ordre de Saint-Jean de Jérusalem, devenu notamment connu sous le nom d'ordre de Malte."
+    domaine: "Héraldique et histoire religieuse"
+    chapitres: [7]
+    statut: "a_verifier"
+    remarque: "Vérifier que l'expression du texte désigne bien cet emblème et non une autre représentation."
+
+  - terme: "Maio"
+    definition: "Terme relevé dans le texte, auquel l'auteur attribue le sens de maison ou de communauté de frères hospitaliers."
+    domaine: "Lexique local et histoire religieuse"
+    chapitres: [7]
+    statut: "a_verifier"
+    remarque: "Sens et origine étymologique non établis ; conserver comme hypothèse de l'auteur jusqu'à vérification documentaire."

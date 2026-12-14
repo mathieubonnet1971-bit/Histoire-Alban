@@ -7,10 +7,15 @@
 \definecolor{bandeauDessin}{RGB}{105,105,105}
 
 \newcommand{\sectionbanner}[3]{%
-	\setcounter{section}{\numexpr#1-1\relax}
-	\refstepcounter{section}
-	\phantomsection
-	\addcontentsline{toc}{section}{#1 -- #2}
+    \setcounter{section}{\numexpr#1-1\relax}
+    \refstepcounter{section}
+    \phantomsection
+    % Mise à jour des en-têtes
+    \markboth{#1 -- #2}{#1 -- #2}
+    % Entrée dans la table des matières
+    \addcontentsline{toc}{section}{%
+        \protect\numberline{#1}#2%
+    }
     \begin{tcolorbox}[
         enhanced,
         colback=bandeauFond,
@@ -36,7 +41,6 @@
     \end{minipage}
     \end{tcolorbox}
 }
-
 
 % Ancien titre
 

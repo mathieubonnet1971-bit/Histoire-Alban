@@ -1,6 +1,80 @@
 This is makeindex, version 2.17 [TeX Live 2023] (kpathsea + Thai support).
-Scanning input file toponymes.idx....done (2 entries accepted, 0 rejected).
-Sorting entries....done (2 comparisons).
-Generating output file toponymes.ind....done (9 lines written, 0 warnings).
+Scanning input file toponymes.idx....
+!! Input index error (file = toponymes.idx, line = 117):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 118):
+   -- Illegal null field.
+
+!! Input index error (file = toponymes.idx, line = 121):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 122):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 123):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 124):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 125):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 126):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 127):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 128):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 129):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 130):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 131):
+   -- Illegal null field.
+
+!! Input index error (file = toponymes.idx, line = 133):
+   -- Illegal null field.
+
+!! Input index error (file = toponymes.idx, line = 141):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 142):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 143):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 144):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 145):
+   -- Illegal null field.
+
+!! Input index error (file = toponymes.idx, line = 148):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 149):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 150):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 151):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 152):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 153):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 154):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 155):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 156):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 157):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 158):
+   -- Illegal null field.
+
+!! Input index error (file = toponymes.idx, line = 163):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 164):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 165):
+   -- Illegal null field.
+!! Input index error (file = toponymes.idx, line = 166):
+   -- Illegal null field.
+done (175 entries accepted, 34 rejected).
+Sorting entries....done (1420 comparisons).
+Generating output file toponymes.ind....done (153 lines written, 0 warnings).
 Output written in toponymes.ind.
 Transcript written in toponymes.ilg.

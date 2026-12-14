@@ -59,6 +59,7 @@
 
 \usepackage{xcolor}
 \usepackage{graphicx}
+\usepackage{subcaption}
 \usepackage{tikz}
 \usepackage[most]{tcolorbox}
 
@@ -241,29 +242,29 @@
 
 % Pages impaires
 \fancyhead[LO]{%
-    \parbox[b]{0.47\textwidth}{\raggedright\small
-        \nouppercase{\leftmark}}%
-}
-\fancyhead[RO]{%
-    \parbox[b]{0.47\textwidth}{\raggedleft\small
+    \parbox[b]{0.75\textwidth}{\raggedright\small
         \nouppercase{\rightmark}}%
 }
+\fancyhead[RO]{%
+    \parbox[b]{0.20\textwidth}{\raggedleft\small
+        Histoire d'Alban}%
+}
 
-\fancyfoot[LO]{Histoire d'Alban}
+\fancyfoot[LO]{Édition revue et corrigée -- 2027}
 \fancyfoot[RO]{\thepage}
 
 % Pages paires
 \fancyhead[LE]{%
-    \parbox[b]{0.47\textwidth}{\raggedright\small
-        \nouppercase{\rightmark}}%
+    \parbox[b]{0.20\textwidth}{\raggedright\small
+        Histoire d'Alban}%
 }
 \fancyhead[RE]{%
-    \parbox[b]{0.47\textwidth}{\raggedleft\small
-        \nouppercase{\leftmark}}%
+    \parbox[b]{0.75\textwidth}{\raggedleft\small
+        \nouppercase{\rightmark}}%
 }
 
 \fancyfoot[LE]{\thepage}
-\fancyfoot[RE]{Histoire d'Alban}
+\fancyfoot[RE]{Édition revue et corrigée -- 2027}
 
 % Filets
 \renewcommand{\headrule}{%
@@ -297,6 +298,9 @@
 \pagenumbering{roman}
 \tableofcontents
 \clearpage
+\listoffigures
+\clearpage
+
 
 % --- Début du document ---
 \pagenumbering{arabic}
@@ -342,6 +346,14 @@
 \input{chapitres/037}
 \input{chapitres/038}
 
+
+\clearpage
+
+\input{glossaires/glossaire}
+
+\clearpage
+
+\input{glossaires/etymologie_alban}
 
 \clearpage
 

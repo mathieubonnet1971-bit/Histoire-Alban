@@ -1,0 +1,261 @@
+titre: Glossaire
+langue: fr
+entrees:
+- terme: Amphore
+  definition: Récipient en terre cuite, généralement muni de deux anses, utilisé dans l’Antiquité pour transporter
+    et conserver des denrées.
+  domaine: Antiquité
+  chapitres:
+  - 2
+  statut: provisoire
+- terme: Archiprêtré
+  definition: Circonscription ecclésiastique regroupant plusieurs paroisses et placée sous la responsabilité d’un
+    archiprêtre.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Baronnie
+  definition: Seigneurie ou territoire relevant de l’autorité d’un baron.
+  domaine: Administration et seigneurie
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Celtes
+  definition: Ensemble de peuples de l’Europe ancienne partageant des langues et des traits culturels apparentés.
+  domaine: Peuples anciens
+  chapitres:
+  - 1
+  - 2
+  statut: provisoire
+- terme: Christianisation
+  definition: Processus de diffusion et d’adoption du christianisme par une population ou dans un territoire.
+  domaine: Religion
+  chapitres:
+  - 4
+  statut: provisoire
+- terme: Civitas
+  definition: Dans l’organisation romaine, communauté civique et territoire placé sous son autorité.
+  domaine: Antiquité romaine
+  chapitres:
+  - 3
+  statut: provisoire
+- terme: Civitas Albiensium
+  definition: Expression latine employée dans le texte pour désigner le territoire associé à Albi. Son périmètre
+    exact et sa chronologie restent à préciser.
+  domaine: Antiquité romaine
+  chapitres:
+  - 3
+  statut: a_verifier
+  remarque: Ne pas assimiler sans vérification cette expression à une circonscription aux limites fixes.
+- terme: Claverie
+  definition: Terme ancien désignant une circonscription ou une entité administrative dans certains territoires.
+    Le sens précis de « chef-lieu de claverie » dans le contexte albanais reste à établir.
+  domaine: Administration et seigneurie
+  chapitres:
+  - 5
+  statut: a_verifier
+- terme: Diocèse
+  definition: Circonscription territoriale placée sous l’autorité d’un évêque.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Dolmen
+  definition: Monument mégalithique formé de pierres verticales supportant une ou plusieurs dalles horizontales
+    ; il est généralement interprété comme une construction funéraire.
+  domaine: Archéologie et Préhistoire
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Garum
+  definition: Condiment liquide de l’Antiquité romaine, préparé à partir de poissons et de sel par fermentation.
+  domaine: Antiquité romaine
+  chapitres:
+  - 2
+  statut: provisoire
+  remarque: Distinguer le condiment du récipient qui a pu le contenir.
+- terme: Gaulois
+  definition: Nom donné par les Romains aux populations celtiques établies notamment dans les territoires correspondant
+    à une grande partie de la France actuelle.
+  domaine: Peuples anciens
+  chapitres:
+  - 2
+  statut: provisoire
+- terme: Gallo-romain
+  definition: Qui se rapporte à la période et aux réalités issues de la rencontre entre les populations gauloises
+    et la domination romaine.
+  domaine: Antiquité romaine
+  chapitres:
+  - 2
+  - 3
+  statut: provisoire
+- terme: Gisement ferreux
+  definition: Terrain ou formation géologique contenant des minerais de fer susceptibles d’être exploités.
+  domaine: Archéologie et Préhistoire
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Légende mariale
+  definition: Récit traditionnel relatif à la Vierge Marie.
+  domaine: Religion
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Légion romaine
+  definition: Grande unité de l’armée romaine, dont les effectifs et l’organisation ont varié selon les époques.
+  domaine: Antiquité romaine
+  chapitres:
+  - 2
+  statut: provisoire
+- terme: Ligures
+  definition: Nom donné dans les sources antiques à des populations établies principalement dans le nord-ouest de
+    l’Italie et les régions voisines.
+  domaine: Peuples anciens
+  chapitres:
+  - 1
+  statut: a_verifier
+  remarque: Leur présence précise dans la région d’Alban, telle qu’évoquée par le texte, reste à documenter.
+- terme: Mansio
+  definition: Relais officiel aménagé le long des voies romaines, permettant notamment aux voyageurs autorisés de
+    faire étape.
+  domaine: Antiquité romaine
+  chapitres:
+  - 3
+  statut: provisoire
+- terme: Maîtrise
+  definition: Dans le domaine religieux, institution pouvant être chargée de la formation et de l’encadrement des
+    enfants de chœur et du chant liturgique.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: a_verifier
+  remarque: Le sens précis de ce terme dans le passage relatif à Sainte-Cécile d’Albi reste à vérifier.
+- terme: Mégalithe
+  definition: Monument préhistorique constitué d’une ou de plusieurs grandes pierres.
+  domaine: Archéologie et Préhistoire
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Menhir
+  definition: Pierre dressée verticalement, généralement isolée, constituant un monument mégalithique.
+  domaine: Archéologie et Préhistoire
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Néolithique
+  definition: Période de la Préhistoire caractérisée notamment par le développement de l’agriculture, de l’élevage,
+    de la pierre polie et de communautés sédentaires.
+  domaine: Archéologie et Préhistoire
+  chapitres:
+  - 1
+  statut: provisoire
+- terme: Obédience
+  definition: Autorité ou juridiction à laquelle une personne ou une communauté religieuse est soumise.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Ornière
+  definition: Trace creusée dans le sol par le passage répété des roues de véhicules.
+  domaine: Voies et circulation
+  chapitres:
+  - 3
+  statut: provisoire
+- terme: Paganus
+  definition: Mot latin à l’origine du français « païen ». Son évolution de sens est complexe et ne se réduit pas
+    à une équivalence avec « paysan ».
+  domaine: Religion
+  chapitres:
+  - 4
+  statut: provisoire
+  remarque: Éviter de présenter le rapprochement avec « paysan » comme une explication étymologique suffisante.
+- terme: Parchemin
+  definition: Support d’écriture fabriqué à partir d’une peau animale préparée.
+  domaine: Histoire et documents
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Portion congrue
+  definition: Sous l’Ancien Régime, revenu minimal destiné à assurer la subsistance d’un prêtre chargé de desservir
+    une paroisse.
+  domaine: Religion et société
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Prieur
+  definition: Religieux chargé de la direction d’un prieuré.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Prieuré-cure
+  definition: Établissement religieux dans lequel un prieuré est également associé à la desserte d’une paroisse.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: a_verifier
+  remarque: La définition pourra être précisée selon l’organisation effective du prieuré d’Alban.
+- terme: Relique
+  definition: Objet ou fragment matériel associé à un saint ou à une personne vénérée, conservé en raison de sa
+    valeur religieuse.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: provisoire
+- terme: Ruthènes
+  definition: Peuple gaulois de l’Antiquité établi dans une région correspondant approximativement au Rouergue actuel.
+  domaine: Peuples anciens
+  chapitres:
+  - 3
+  statut: provisoire
+- terme: Sarcophage
+  definition: Coffre destiné à recevoir un corps après la mort.
+  domaine: Archéologie et funéraire
+  chapitres:
+  - 4
+  statut: provisoire
+- terme: Sévère
+  definition: Nom porté par plusieurs empereurs romains. Le texte mentionne une pièce d’or à l’effigie de Sévère,
+    sans permettre d’identifier précisément l’empereur représenté.
+  domaine: Antiquité romaine
+  chapitres:
+  - 2
+  statut: a_verifier
+  remarque: Ne pas attribuer la monnaie à un empereur ni à une catégorie monétaire précise sans document complémentaire.
+- terme: Synodaticum
+  definition: Terme latin employé dans le texte pour désigner une taxe liée à la visite épiscopale.
+  domaine: Religion et administration
+  chapitres:
+  - 5
+  statut: a_verifier
+  remarque: Nature exacte et usage local à documenter.
+- terme: Vicaire perpétuel
+  definition: Prêtre chargé durablement d’assurer le service religieux d’une paroisse, dans le cadre d’une organisation
+    où la charge paroissiale et ses revenus peuvent être distincts.
+  domaine: Religion
+  chapitres:
+  - 5
+  statut: a_verifier
+  remarque: La définition devra être confrontée au statut précis décrit dans le document.
+- terme: Villa
+  definition: Dans le monde romain, domaine rural pouvant comprendre une résidence et des bâtiments liés à l’exploitation
+    agricole.
+  domaine: Antiquité romaine
+  chapitres:
+  - 3
+  statut: provisoire
+- terme: Vocable
+  definition: Nom d’un saint ou d’une figure religieuse sous le patronage de laquelle une église est placée.
+  domaine: Religion
+  chapitres:
+  - 4
+  statut: provisoire
+- terme: Wisigoths
+  definition: Peuple germanique ayant établi un royaume dans une partie de l’ancien Empire romain d’Occident, notamment
+    dans le sud de la Gaule et en Hispanie.
+  domaine: Peuples anciens
+  chapitres:
+  - 4
+  statut: provisoire
+  remarque: L’appellation « sarcophage wisigoth » du chapitre 4 reste une attribution à confirmer.

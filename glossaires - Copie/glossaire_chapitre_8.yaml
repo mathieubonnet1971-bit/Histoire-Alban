@@ -1,0 +1,120 @@
+titre: "Glossaire du chapitre 8 — Alban et les Hospitaliers"
+langue: "fr"
+entrees:
+  - terme: "Cité féodale"
+    definition: "Agglomération organisée dans le cadre d'une seigneurie, pouvant être protégée par des fortifications et soumise à des droits seigneuriaux."
+    domaine: "Histoire médiévale"
+    chapitres: [8]
+    statut: "provisoire"
+    remarque: "Expression descriptive employée par l'auteur ; ne préjuge pas du statut juridique exact d'Alban."
+
+  - terme: "Rempart"
+    definition: "Ouvrage défensif, généralement maçonné, qui entoure ou protège un espace habité."
+    domaine: "Architecture militaire"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Crénelé"
+    definition: "Qui est muni de créneaux, c'est-à-dire d'ouvertures alternant avec des parties pleines au sommet d'un mur défensif."
+    domaine: "Architecture militaire"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Fossé"
+    definition: "Excavation creusée devant une enceinte ou un ouvrage fortifié pour en renforcer la défense."
+    domaine: "Architecture militaire"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Comté"
+    definition: "Territoire relevant d'un comte, dont l'étendue et les pouvoirs associés ont varié selon les périodes."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Seigneurie"
+    definition: "Ensemble de droits et de pouvoirs exercés par un seigneur sur un territoire et sur les personnes qui en dépendent."
+    domaine: "Histoire médiévale"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Abbaye"
+    definition: "Établissement monastique dirigé par un abbé ou une abbesse ; le terme peut aussi désigner les biens et la communauté qui lui sont attachés."
+    domaine: "Vocabulaire religieux"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Franchise"
+    definition: "Privilège ou ensemble de droits accordés à une communauté ou à une localité, pouvant notamment alléger certaines obligations seigneuriales."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+    remarque: "Le contenu précis des franchises accordées aux villes évoquées n'est pas détaillé dans cet extrait."
+
+  - terme: "Consul"
+    definition: "Dans certaines villes du Midi médiéval et moderne, magistrat municipal élu ou désigné pour représenter et administrer la communauté."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+    remarque: "Les modalités de désignation varient selon les lieux et les périodes."
+
+  - terme: "Juge mage"
+    definition: "Magistrat supérieur d'une juridiction d'Ancien Régime, dont les attributions dépendaient de l'organisation judiciaire locale."
+    domaine: "Histoire de la justice"
+    chapitres: [8]
+    statut: "a_verifier"
+    remarque: "Préciser le rôle exact du juge mage de la sénéchaussée de Castres dans la désignation des consuls d'Alban."
+
+  - terme: "Sénéchal"
+    definition: "Officier représentant une autorité seigneuriale ou royale, chargé selon les périodes de fonctions administratives, judiciaires ou militaires."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Sénéchaussée"
+    definition: "Circonscription administrative et judiciaire placée sous l'autorité d'un sénéchal."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Justice d'Église"
+    definition: "Justice exercée par une autorité ecclésiastique dans les limites de sa juridiction."
+    domaine: "Histoire de la justice"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Bulle"
+    definition: "Acte officiel émanant du pape, authentifié par un sceau appelé bulle."
+    domaine: "Vocabulaire religieux et diplomatique"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Juridiction"
+    definition: "Pouvoir de connaître d'une affaire et de rendre la justice ; désigne également le territoire ou les personnes soumis à ce pouvoir."
+    domaine: "Histoire de la justice"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Bénédictin"
+    definition: "Relatif à l'ordre monastique suivant la règle de saint Benoît ; un bénédictin est un moine de cet ordre."
+    domaine: "Vocabulaire religieux"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Notaire"
+    definition: "Officier public chargé notamment de recevoir et d'authentifier des actes ; dans le contexte médiéval, les fonctions et statuts peuvent différer de ceux du notariat contemporain."
+    domaine: "Histoire institutionnelle"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Métropolitain"
+    definition: "Qualifie un archevêque ou un siège archiépiscopal ayant autorité métropolitaine sur une province ecclésiastique."
+    domaine: "Vocabulaire ecclésiastique"
+    chapitres: [8]
+    statut: "provisoire"
+
+  - terme: "Archevêque"
+    definition: "Évêque placé à la tête d'un archidiocèse ; il peut exercer une autorité métropolitaine sur les diocèses d'une province ecclésiastique."
+    domaine: "Vocabulaire ecclésiastique"
+    chapitres: [8]
+    statut: "provisoire"
