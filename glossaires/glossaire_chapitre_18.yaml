@@ -1,0 +1,116 @@
+titre: 'Glossaire du chapitre 18 — Alban au XVIe siècle : les Passemar et la réorganisation du territoire'
+langue: fr
+entrees:
+- terme: Lieutenant du roi
+  definition: Officier représentant le pouvoir royal dans un territoire ou une circonscription ; ses compétences
+    exactes dépendent de la charge considérée.
+  domaine: Administration royale
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte qualifie Étienne de Moret de lieutenant du roi pour la baronnie d’Alban en 1545. La nature
+    précise de cette lieutenance reste à documenter.
+- terme: Baronnie
+  definition: Territoire relevant de l’autorité d’un baron, avec des droits seigneuriaux associés.
+  domaine: Organisation féodale
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le chapitre évoque la baronnie d’Alban et le roi François Ier comme seigneur baron.
+- terme: Rente
+  definition: Revenu périodique dû en vertu d'un droit, d'une obligation ou de la possession d'un bien.
+  domaine: Économie et société
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: En 1561, Guillaume de Passemar acquiert des rentes attachées à plusieurs paroisses et masages.
+- terme: Masage
+  definition: Terme ancien employé ici pour désigner un ensemble de mas ou un hameau ; son sens local précis est
+    à vérifier.
+  domaine: Toponymie et habitat
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte donne explicitement la glose « hameaux » entre parenthèses.
+- terme: Cadastre
+  definition: Document administratif recensant les propriétés foncières, leurs détenteurs et diverses indications
+    utiles à leur identification et à leur imposition.
+  domaine: Administration et territoire
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le chapitre utilise le cadastre de 1598 pour situer les propriétaires et les institutions.
+- terme: Vocable
+  definition: Nom sous lequel une église ou une chapelle est placée sous le patronage d'un saint ou d'une figure
+    religieuse.
+  domaine: Vocabulaire religieux
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Notre-Dame d'Alban est également désignée sous le vocable de Notre-Dame de Pitié.
+- terme: Claverie
+  definition: Terme ancien désignant ici une circonscription ou organisation ecclésiastique locale ; son statut
+    exact et son équivalence avec un doyenné restent à vérifier.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte présente Alban comme chef-lieu de claverie et rapproche cette fonction de celle d'une tête
+    de doyenné.
+- terme: Archiprêtré
+  definition: Circonscription ecclésiastique placée sous l'autorité d'un archiprêtre.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le chapitre indique que l'ancien archiprêtré de Négremont aurait été remplacé par la claverie d'Alban.
+- terme: Chapellenie
+  definition: Fondation religieuse dotée de biens ou de revenus destinés à financer un service religieux, notamment
+    la célébration de messes.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le chapitre mentionne treize chapellenies, dont celles de Saint-Laurent et de Sainte-Anne.
+- terme: Fondation pieuse
+  definition: Fondation constituée pour financer une œuvre ou un service religieux, par exemple des messes ou l'entretien
+    d'un lieu de culte.
+  domaine: Vocabulaire religieux
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte propose cette expression comme équivalent contemporain de « chapellenie » ; les deux termes
+    ne sont pas nécessairement strictement interchangeables.
+- terme: Feu
+  definition: Unité de dénombrement correspondant généralement à un foyer ou ménage, et non à une personne isolée.
+  domaine: Démographie historique
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte compare une estimation de 400 feux à moins de 60 feux mentionnés dans le cadastre de 1598.
+- terme: Livre
+  definition: Unité monétaire de compte utilisée sous l'Ancien Régime, divisée en sous et deniers selon les systèmes
+    et périodes.
+  domaine: Monnaie et économie
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Les rentes sont vendues pour 600 livres en 1561.
+- terme: Hospitaliers
+  definition: Membres de l'ordre religieux et militaire de l'Hôpital de Saint-Jean de Jérusalem, héritier d'une
+    partie des biens et fonctions des Templiers après la suppression de leur ordre.
+  domaine: Ordres religieux et militaires
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le chapitre les mentionne dans l'ordre des détenteurs ou institutions figurant au cadastre de 1598.
+    La formule « successeurs des Templiers » mérite d'être nuancée.
+- terme: Chapitre cathédral
+  definition: Collège des chanoines attaché à une cathédrale, chargé notamment de la prière liturgique et de certaines
+    responsabilités institutionnelles.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 18
+  statut: provisoire
+  remarque: Le texte indique que le chapitre cathédral de Castres remplace l'abbaye Saint-Benoît et reçoit un lien
+    juridique avec la paroisse d'Alban.
