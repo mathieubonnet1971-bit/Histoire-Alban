@@ -3,7 +3,8 @@
   \item Abbé Hermet, 2
   \item Adhémar, abbé, 13
   \item Alary, Jean, 16
-  \item Albert, Jean, 21, 22
+  \item Albert, Jean, 21--23
+  \item Ambres, baron d’, 24
   \item Amig, Pierre, 16
   \item Anjou, ducs d', 14
   \item Armagnac, comtes d', 14
@@ -21,6 +22,7 @@
   \item Bernard Olim, 4
   \item Bernat de Saint-Sernin, 5
   \item Berry, ducs de, 14
+  \item Boffille de Juge, 23
   \item Bollille de Juge, 18
   \item Bonnet, 16
   \item Brandouin, 7
@@ -36,6 +38,8 @@
   \item Cappélanyé, famille de, 20
   \item Cathala, Jean, 19
   \item Caudière, François, 19
+  \item Caussanel, 24
+  \item Caussé, 24
   \item Caussé, Antoine, 19
   \item Charles VIII, 18
   \item Clergue, 15
@@ -44,6 +48,8 @@
   \item Clément IV, 6
   \item Clément VIII, 19
   \item Cohen, Gustave, 7
+  \item Comte, 24
+  \item Cornusson, 24
   \item Cros, Marcel, 16
   \item César, 18
 
@@ -52,10 +58,13 @@
   \item Dauphin, Robert, 17
   \item Dauville, 22
   \item Davy, Lyéric, 15
+  \item Del Bène, Monseigneur, 24
   \item Dizarn, Jean, 17
   \item Domergue, Bernat, 15
   \item Du Cange, 13
+  \item Duin, 23
   \item Durand de Beaucaire, 13
+  \item Durand, capitaine, 24
   \item Durant de Beaucaire, 4
 
   \indexspace
@@ -84,11 +93,13 @@
   \indexspace
 
   \item Henri de Lausanne, 4
+  \item Henri IV, 22, 25
 
   \indexspace
 
   \item Janes, Pierre Raymond de, 6
   \item Jean d'Armagnac, 18
+  \item Joyeuse, duc de, 25
   \item Juge, Boffille de, 20
 
   \indexspace
@@ -107,8 +118,13 @@
   \item M. Délécouls, 4
   \item M. Sahue, 2
   \item Mammesse, Pierre de, 19
+  \item Manelphe, 25
+  \item Marchet, 24
   \item Montfort, Philippe de, 6
   \item Montfort, Simon de, 6
+  \item Montgomery, comte de, 24
+  \item Montmorency, comte de, 24
+  \item Montmorency, duc de, 23
   \item Moret (famille), 18, 22
   \item Moret, Dominique de, 16, 17
   \item Moret, famille de, 16
@@ -133,16 +149,20 @@
   \indexspace
 
   \item Passac, Gaucher de, 15
+  \item Passemar, 24
   \item Passemar, Guillaume, 19
   \item Passemar, Guillaume Louis Auguste, 5
   \item Paul, saint, 13
   \item Paulin, Isarn de, 11
+  \item Petras, 24
   \item Peyrole, Raymond de, 17
   \item Philippe IV le Bel, 7
   \item Pierre ?alvan [?lecture incertaine?], 18
   \item Pierre de Bruys, 4
+  \item Portal, 24
   \item Puech, Jean, 22
   \item Pujol, 7
+  \item Pujol de la Tapie, 22
   \item Pujol, Antoine, 21
 
   \indexspace
@@ -151,6 +171,7 @@
 
   \indexspace
 
+  \item Rabastens, Bertrand de, 23
   \item Rabastens, Philippe Jean de, 17
   \item Rames, Armand de, 16
   \item Rauly, Bertrand, 17
@@ -160,6 +181,7 @@
   \item Rollandet, Jean, 5
   \item Roque, Bertrand de la, 17
   \item Roque, Giscarde de la, 17
+  \item Rossignol, 22, 26
   \item Roustan, 2
   \item Routoulp, 11
   \item Routoulp, Paul, 6
@@ -168,19 +190,25 @@
   \indexspace
 
   \item Sales, François de, 7
+  \item Salluste, Louis, 22
+  \item Salvy Puech, 25
   \item Sandral, 11
+  \item Sendral, Jean, 26
   \item Simon de Sully, 4
   \item Solages, Bertrand de, 18
   \item Solages, Bruno de, 19
   \item Solages, François de, 19
   \item Solages, Hugues de, 19
   \item Soutou, professeur, 12
+  \item Sully, 22, 26
 
   \indexspace
 
   \item Théophile, 7
   \item Trencavel, Raymond, 5
   \item Trouillet, 11
+  \item Tudor, 25
+  \item Turenne, 24
 
   \indexspace
 
@@ -191,5 +219,6 @@
   \item Vernhet, Jean, 18
   \item Vernhette (famille), 18
   \item Villeneuve, 11
+  \item Véronique, 25
 
 \end{theindex}
