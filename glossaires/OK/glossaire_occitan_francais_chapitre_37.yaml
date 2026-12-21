@@ -1,0 +1,35 @@
+titre: Glossaire occitan–français — chapitre 37
+langue: fr
+entrees:
+- terme: lou prat sacrat
+  traduction: le pré sacré
+  expression: true
+  commentaire: Traduction donnée en note dans le chapitre. Graphie et forme dialectale à confronter aux sources
+    locales.
+  statut: à_verifier
+- terme: lou cremàdis
+  traduction: le brûlis
+  expression: true
+  commentaire: Traduction donnée en note par l'auteur ; conserver l'accentuation transcrite.
+  statut: à_verifier
+- terme: la foun dé l'escudèlo
+  traduction: la fontaine de l'écuelle
+  expression: true
+  commentaire: Forme citée aux environs de Massals ; graphie à vérifier.
+  statut: à_verifier
+- terme: la foun blanco dé carmé
+  traduction: la fontaine blanche de Carmaux
+  expression: true
+  commentaire: Traduction fournie dans la note du texte ; le référent de « Carmé » reste à contrôler.
+  statut: à_verifier
+- terme: la fon dal loup mort
+  traduction: la fontaine du loup mort
+  expression: true
+  commentaire: Forme citée dans les abords immédiats d'Alban ; graphie à vérifier.
+  statut: à_verifier
+- terme: lou piots del Boucaillou
+  traduction: le puits ou la colline du petit bouc
+  expression: true
+  commentaire: 'La note de l''auteur propose deux interprétations (« puits » ou « colline ») : ne pas trancher sans
+    étude linguistique et topographique.'
+  statut: non_resolu

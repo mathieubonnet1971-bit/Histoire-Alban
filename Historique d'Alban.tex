@@ -295,8 +295,8 @@
 
 \usepackage{imakeidx}
 
-\makeindex[name=toponymes,title=Index des toponymes]
-\makeindex[name=patronymes,title=Index des patronymes]
+\makeindex[intoc,name=toponymes,title=Index des toponymes]
+\makeindex[intoc,name=patronymes,title=Index des patronymes]
 
 % ------------------------------------------------------------
 % FIN DU PRÉAMBULE
@@ -371,11 +371,16 @@
 
 \clearpage
 
+\input{glossaires/glossaire_occitan_francais}
+
+\clearpage
+
 \printindex[toponymes]
 
 \clearpage
 
 \printindex[patronymes]
+
 
 
 %\input{chapitres/028-quatrième-de-couverture}

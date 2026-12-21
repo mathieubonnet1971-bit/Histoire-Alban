@@ -1,0 +1,43 @@
+# Glossaire occitan–français — chapitre 30
+# Les analyses incertaines sont signalées et ne valent pas étymologies démontrées.
+- entree: patus
+  traduction: pâtis ; terrain communal, souvent destiné au pacage
+  commentaire: Forme citée entre guillemets dans le chapitre. Son origine linguistique et sa graphie locale
+    sont à vérifier.
+  statut: a_verifier
+- entree: mas
+  traduction: mas ; ferme ou groupe d'habitations rurales
+  commentaire: Terme méridional passé dans l'usage français régional.
+  statut: a_verifier
+- entree: tènement
+  traduction: ensemble foncier ; unité de terres
+  commentaire: Terme de vocabulaire foncier présent dans le français régional et les actes anciens ; ne
+    pas le présenter comme exclusivement occitan.
+  statut: a_verifier
+- entree: Fanguézié
+  traduction: non établie
+  commentaire: Ancien nom attribué au Verdier dans le chapitre. La forme est à rapprocher éventuellement
+    de la famille de fanga (boue), mais le texte ne démontre pas cette analyse.
+  statut: non_resolu
+- entree: Guilhaume
+  traduction: Guillaume
+  commentaire: Graphie ancienne ou régionale citée par l'auteur pour illustrer la notation de sons occitans.
+  statut: a_verifier
+- entree: Auverhe
+  traduction: forme non identifiée avec certitude
+  commentaire: Exemple cité dans le chapitre ; vérifier la lecture et la forme exacte dans la source.
+  statut: non_resolu
+- entree: Planhe / Plagne
+  traduction: formes graphiques rapprochées par l'auteur
+  commentaire: Le chapitre rapproche ces graphies de Planhieu. Ne pas en déduire une règle générale sans
+    étude phonétique et documentaire.
+  statut: a_verifier
+- entree: Planhieu
+  traduction: nom de lieu ; sens non établi dans le passage
+  commentaire: Le texte rapproche Planhieu de Plagne et Planhe dans une remarque sur les graphies et prononciations.
+  statut: non_resolu
+- entree: Graulhet
+  traduction: nom de lieu
+  commentaire: Le chapitre évoque la prononciation de ce toponyme dans une remarque sur les sons occitans
+    ; la graphie seule ne permet pas de restituer la prononciation.
+  statut: a_verifier

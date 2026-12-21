@@ -1,0 +1,31 @@
+titre: Glossaire occitan–français — chapitre 32
+langue: fr
+entrees:
+- terme: abeuradous
+  traduction: abreuvoirs
+  expression: camy des abeuradous
+  commentaire: Le texte traduit l'expression par le contexte d'un chemin précédant
+    la Fountaurio. Forme et graphie à confronter aux usages occitans locaux.
+  statut: a_verifier
+- terme: camy
+  traduction: chemin
+  expression: camy des abeuradous
+  commentaire: Forme occitane correspondant ici à « chemin ». Graphie à harmoniser
+    avec la norme retenue pour le glossaire.
+  statut: provisoire
+- terme: foun
+  traduction: source, fontaine
+  expression: La foun dé Carmé
+  commentaire: Le chapitre indique que cette forme a été raccourcie en « La Fon ».
+  statut: provisoire
+- terme: ròc
+  traduction: rocher, roc
+  expression: ròc de la Capélanyé
+  commentaire: Le texte identifie cette forme dans le nom du ruisseau de la Chapelaine.
+  statut: provisoire
+- terme: Capélanyé
+  traduction: chapellenie (selon l'explication donnée dans le chapitre)
+  expression: ròc de la Capélanyé
+  commentaire: Interprétation fournie par l'auteur ; forme exacte et analyse linguistique
+    à vérifier.
+  statut: a_verifier

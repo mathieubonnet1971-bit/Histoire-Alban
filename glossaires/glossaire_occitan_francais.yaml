@@ -1,0 +1,475 @@
+entrees:
+- terme: puech
+  traduction: hauteur ; colline ; sommet
+  commentaire: >
+    Terme occitan fréquent dans la toponymie. Le sens précis dépend du relief
+    désigné.
+  statut: a_verifier
+
+- terme: fumut
+  expression: puech fumut
+  traduction: hauteur fumante ; hauteur enfumée
+  commentaire: >
+    Traduction indicative. Le sens local de l'adjectif et la graphie exacte
+    restent à confirmer.
+  statut: a_verifier
+
+- terme: roque
+  expression: Roque fumade
+  traduction: roche ; rocher
+  commentaire: >
+    Élément toponymique occitan. L'expression complète est à examiner dans
+    le glossaire étymologique.
+  statut: a_verifier
+
+- terme: corno
+  expression: Corno bén
+  traduction: corne ; pointe ; éperon (sens possible selon le relief)
+  commentaire: >
+    Le sens de corno dans ce nom de lieu n'est pas établi par le seul extrait.
+  statut: a_verifier
+
+- terme: bén
+  expression: Corno bén ; Puech de Buffo-bén
+  traduction: bien ; bon
+  commentaire: >
+    Valeur exacte à déterminer selon la construction et la prononciation
+    locale des expressions.
+  statut: a_verifier
+
+- terme: buffo
+  expression: Buffo-bén
+  traduction: souffler (sens verbal possible)
+  commentaire: >
+    Interprétation indicative ; le composé Buffo-bén demande une vérification
+    dans la forme dialectale locale.
+  statut: a_verifier
+
+- terme: canta
+  expression: Cantelauze ; Canti-grèl
+  traduction: chanter
+  commentaire: >
+    Élément verbal présent dans les deux noms, selon l'explication donnée
+    dans le chapitre.
+  statut: a_verifier
+
+- terme: alauza
+  expression: Cantelauze
+  traduction: alouette
+  commentaire: >
+    Le chapitre interprète Cantelauze comme « chante alouette ».
+  statut: a_verifier
+
+- terme: grèl
+  expression: Canti-grèl
+  traduction: grillon
+  commentaire: >
+    Traduction donnée dans le chapitre : « chante grillon ».
+  statut: a_verifier
+
+- terme: rana
+  expression: Cantarrano
+  traduction: grenouille
+  commentaire: >
+    Interprétation suggérée par le chapitre ; la forme exacte et la segmentation
+    du composé restent à vérifier.
+  statut: a_verifier
+
+- terme: estournial
+  expression: prat aux estournials
+  traduction: étourneau
+  commentaire: >
+    Estournial est rapproché du français étourneau. Prat signifie pré.
+    L'expression complète peut donc se comprendre comme « pré aux étourneaux ».
+  statut: a_verifier
+
+- terme: prat
+  expression: prat aux estournials
+  traduction: pré ; prairie
+  commentaire: >
+    Forme occitane correspondant au français pré.
+  statut: a_verifier
+
+- terme: casse
+  expression: Casse lou
+  traduction: chêne (sens possible)
+  commentaire: >
+    Le chapitre cite cette forme parmi les noms jugés inquiétants, sans en
+    donner une traduction certaine. Ne pas retenir cette proposition sans
+    vérification dialectale.
+  statut: a_verifier
+
+- terme: comba
+  expression: combe dal boulp
+  traduction: combe ; petite vallée
+  commentaire: >
+    Forme occitane correspondant au français combe.
+  statut: a_verifier
+
+- terme: boulp
+  expression: combe dal boulp ; routaboul
+  traduction: renard
+  commentaire: >
+    Le chapitre rapproche boulp du latin vulpes. La forme occitane et sa
+    graphie locale sont à confirmer.
+  statut: a_verifier
+
+- terme: las bèssanos
+  expression: las béssanos
+  traduction: non déterminée
+  commentaire: >
+    Terme cité dans une série de noms évoquant les troupeaux, mais le chapitre
+    ne fournit pas de traduction. À conserver sans interprétation en attendant
+    une attestation locale.
+  statut: non_resolu
+
+- terme: cabra
+  traduction: chèvre
+  commentaire: >
+    Base lexicale à rapprocher des formes Cabretto et Cabrieyro. Les suffixes
+    et la valeur exacte de chaque forme restent à examiner.
+  statut: a_verifier
+
+- terme: cabrot
+  expression: plano das cabrots
+  traduction: chevreau
+  commentaire: >
+    Le chapitre rattache cette forme aux chèvres et aux troupeaux. La traduction
+    précise peut varier selon l'usage local.
+  statut: a_verifier
+
+- terme: cabretto
+  expression: Cabretto
+  traduction: petite chèvre ; chevreau (interprétation possible)
+  commentaire: >
+    Forme citée dans le chapitre. La valeur du suffixe et le sens local exact
+    restent à confirmer.
+  statut: a_verifier
+
+- terme: cabrieyro
+  expression: Cabrieyro
+  traduction: lieu lié aux chèvres (interprétation possible)
+  commentaire: >
+    Nom cité parmi les appellations évoquant les troupeaux de chèvres.
+    Traduction exacte non établie.
+  statut: a_verifier
+
+- terme: biquet
+  expression: Biquet
+  traduction: petit bouc ; chevreau
+  commentaire: >
+    Forme transparente en français régional ou en occitan francisé ; son statut
+    linguistique exact dans ce toponyme reste à préciser.
+  statut: a_verifier
+
+- terme: garric
+  expression: Al Garrio gros ; Garriquet
+  traduction: chêne
+  commentaire: >
+    Le chapitre donne explicitement le sens de chêne. Garrio et Garriquet
+    sont des formes toponymiques à conserver dans leur graphie source.
+  statut: a_verifier
+
+- terme: nespolièr
+  expression: Lou Nespouliè
+  traduction: néflier
+  commentaire: >
+    Arbre donnant les nèfles. La graphie Lou Nespouliè est celle reproduite
+    dans le chapitre.
+  statut: a_verifier
+
+- terme: ginèsta
+  expression: Ginestous ; Ginestières
+  traduction: genêt
+  commentaire: >
+    Le chapitre rattache ces deux noms au genêt. Les formes toponymiques
+    complètes relèvent aussi du glossaire étymologique.
+  statut: a_verifier
+
+- terme: claux
+  expression: al Claux magré
+  traduction: enclos ; espace clos (sens possible)
+  commentaire: >
+    Élément toponymique fréquent dans le Midi. Le sens précis de l'expression
+    complète n'est pas établi par l'extrait.
+  statut: a_verifier
+
+- terme: romegar
+  expression: Roumégarié ; Broumégayré
+  traduction: ronce ; ronciers (famille lexicale)
+  commentaire: >
+    Le chapitre associe Roumégarié à un champ de ronces et rapproche
+    Broumégayré de cette famille de mots. Les formes et nuances locales
+    restent à confirmer.
+  statut: a_verifier
+
+- terme: combo
+  expression: Combo flourido
+  traduction: combe ; vallée
+  commentaire: >
+    Forme apparentée à comba. Le chapitre traduit l'expression par « joli val
+    parfumé » ; flourido est rendu par « fleurie ».
+  statut: a_verifier
+
+- terme: florit
+  expression: flourido
+  traduction: fleuri ; en fleurs
+  commentaire: >
+    Forme féminine dans l'expression Combo flourido. Graphie locale à conserver
+    telle qu'elle apparaît dans la source.
+  statut: a_verifier
+
+- terme: ort
+  expression: Hortiguet ; Ourtiguet
+  traduction: jardin ; jardin potager (rapprochement possible)
+  commentaire: >
+    Le chapitre évoque « Notre-Dame au petit jardin » et donne les graphies
+    Hortiguet et Ourtiguet. Le rapprochement lexical est à vérifier ; les noms
+    propres sont également traités dans le glossaire étymologique.
+  statut: a_verifier
+# Glossaire occitan–français — chapitre 29
+# Les interprétations incertaines sont signalées ; elles ne constituent pas des étymologies démontrées.
+- terme: roque
+  traduction: rocher ; roche
+  commentaire: Élément récurrent dans plusieurs noms de lieux du chapitre.
+  statut: a_verifier
+- terme: puech
+  traduction: hauteur ; colline ; sommet
+  commentaire: Terme toponymique occitan ; le relief précis dépend du lieu.
+  statut: a_verifier
+- terme: guilhe
+  traduction: aiguille (selon l'explication du chapitre)
+  commentaire: Dans « Puech de la guilhe », traduit par « colline de l'aiguille » ; sens local à confirmer.
+  statut: a_verifier
+- terme: pounchut
+  traduction: pointu ; aigu
+  commentaire: Dans « Roc pounchut » ; graphie locale conservée.
+  statut: a_verifier
+- terme: agude
+  traduction: aiguë ; pointue
+  commentaire: Rapproché dans le chapitre du latin acutus.
+  statut: a_verifier
+- terme: pausadou
+  traduction: lieu de repos ; endroit où l'on se repose (hypothèse)
+  commentaire: Le chapitre propose une lecture humoristique sous forme de question.
+  statut: a_verifier
+- terme: couffines
+  traduction: sens non établi
+  commentaire: Le texte suggère une association avec le pourri, mais ne la démontre pas.
+  statut: non_resolu
+- terme: fanguezié
+  traduction: lieu boueux (hypothèse)
+  commentaire: Rapproché de Fangouze ; interprétation interrogative dans le texte.
+  statut: a_verifier
+- terme: fangouze
+  traduction: boue ; terrain fangeux (hypothèse)
+  commentaire: Sens proposé par le contexte, à confirmer localement.
+  statut: a_verifier
+- terme: piquo
+  traduction: pique ; pique/perc(e) (valeur verbale possible)
+  commentaire: Présent dans « Piquo mouro, piquo souquo, Piquo talen » ; ne pas fixer une traduction sans
+    source dialectale.
+  statut: a_verifier
+- terme: mouro
+  traduction: sens non établi
+  commentaire: Élément de l'expression citée ; traduction incertaine.
+  statut: non_resolu
+- terme: souquo
+  traduction: sens non établi
+  commentaire: Élément de l'expression citée ; traduction incertaine.
+  statut: non_resolu
+- terme: talen
+  traduction: talent ; faim (rapprochement possible)
+  commentaire: Le sens de l'expression complète n'est pas établi par le passage.
+  statut: a_verifier
+- terme: milho
+  traduction: millet ; maïs selon les usages régionaux
+  commentaire: Le chapitre donne « Milho po » comme « pain noir » ; le sens exact de l'expression reste
+    à vérifier.
+  statut: a_verifier
+- terme: po
+  traduction: pain (forme possible)
+  commentaire: Dans « Milho po », interprété dans le chapitre comme « pain noir ».
+  statut: a_verifier
+- terme: douzil
+  traduction: robinet ; petite pièce de bois servant à tirer le liquide d'un tonneau (sens possible)
+  commentaire: Le jeu de mots avec l'ivrogne est une hypothèse humoristique du texte.
+  statut: a_verifier
+- terme: tiro cambo
+  traduction: tire-jambe / tire la jambe (lecture possible)
+  commentaire: Interprétation incertaine ; le chapitre pose la question sans conclure.
+  statut: a_verifier
+- terme: gleye
+  traduction: église
+  commentaire: 'Dans « Lou prat de la gleye » : le pré de l''église.'
+  statut: a_verifier
+- terme: prat
+  traduction: pré ; prairie
+  commentaire: Présent dans plusieurs noms de lieux.
+  statut: a_verifier
+- terme: espital
+  traduction: hôpital ; hospice
+  commentaire: Forme occitane rapprochée de l'Hôpital dans le chapitre.
+  statut: a_verifier
+- terme: espitaleyre
+  traduction: forme liée à l'hôpital (lieu ou dépendance possible)
+  commentaire: Sens précis à vérifier.
+  statut: a_verifier
+- terme: rèc
+  traduction: ruisseau ; petit cours d'eau
+  commentaire: Dans « Rèc de l'Espital » ; graphie locale à conserver.
+  statut: a_verifier
+- terme: fon
+  traduction: source ; fontaine
+  commentaire: Dans « La Fon de Carmé ».
+  statut: a_verifier
+- terme: fountaurio
+  traduction: fontaine (forme locale possible)
+  commentaire: Nom cité sous la forme « La Fountaurio ».
+  statut: a_verifier
+- terme: panissac
+  traduction: sac à pain
+  commentaire: Surnom expliqué explicitement dans le chapitre.
+  statut: a_verifier
+- terme: bartissou
+  traduction: sens non établi
+  commentaire: Surnom de Guillaume Carmé ; le chapitre ne donne pas de traduction.
+  statut: non_resolu
+- terme: tuffery
+  traduction: sens non établi
+  commentaire: Surnom de Pierre Foulcher ; ne pas lui attribuer d'étymologie sans attestation.
+  statut: non_resolu
+- terme: bacou
+  traduction: sens non établi
+  commentaire: Surnom de Pierre Augé ; traduction absente du passage.
+  statut: non_resolu
+- terme: paysan
+  traduction: paysan
+  commentaire: Dans « Lou Paysan », surnom francisé ou occitanisé.
+  statut: a_verifier
+- terme: gran
+  traduction: grand
+  commentaire: Dans « Lou gran », surnom de Pierre Combes.
+  statut: a_verifier
+- terme: delséc
+  traduction: sens non établi
+  commentaire: Surnom de Barthélemy Combes ; forme à documenter.
+  statut: non_resolu
+- terme: lènsolot
+  traduction: sens non établi
+  commentaire: Surnom d'Antoine Panis ; forme à documenter.
+  statut: non_resolu
+- terme: patricat
+  traduction: sens non établi
+  commentaire: Surnom d'Antoine Panis ; forme à documenter.
+  statut: non_resolu
+- terme: patus
+  traduction: pâtis ; terrain communal, souvent destiné au pacage
+  commentaire: Forme citée entre guillemets dans le chapitre. Son origine linguistique et sa graphie locale
+    sont à vérifier.
+  statut: a_verifier
+- terme: mas
+  traduction: mas ; ferme ou groupe d'habitations rurales
+  commentaire: Terme méridional passé dans l'usage français régional.
+  statut: a_verifier
+- terme: tènement
+  traduction: ensemble foncier ; unité de terres
+  commentaire: Terme de vocabulaire foncier présent dans le français régional et les actes anciens ; ne
+    pas le présenter comme exclusivement occitan.
+  statut: a_verifier
+- terme: Fanguézié
+  traduction: non établie
+  commentaire: Ancien nom attribué au Verdier dans le chapitre. La forme est à rapprocher éventuellement
+    de la famille de fanga (boue), mais le texte ne démontre pas cette analyse.
+  statut: non_resolu
+- terme: Guilhaume
+  traduction: Guillaume
+  commentaire: Graphie ancienne ou régionale citée par l'auteur pour illustrer la notation de sons occitans.
+  statut: a_verifier
+- terme: Auverhe
+  traduction: forme non identifiée avec certitude
+  commentaire: Exemple cité dans le chapitre ; vérifier la lecture et la forme exacte dans la source.
+  statut: non_resolu
+- terme: Planhe / Plagne
+  traduction: formes graphiques rapprochées par l'auteur
+  commentaire: Le chapitre rapproche ces graphies de Planhieu. Ne pas en déduire une règle générale sans
+    étude phonétique et documentaire.
+  statut: a_verifier
+- terme: Planhieu
+  traduction: nom de lieu ; sens non établi dans le passage
+  commentaire: Le texte rapproche Planhieu de Plagne et Planhe dans une remarque sur les graphies et prononciations.
+  statut: non_resolu
+- terme: Graulhet
+  traduction: nom de lieu
+  commentaire: Le chapitre évoque la prononciation de ce toponyme dans une remarque sur les sons occitans
+    ; la graphie seule ne permet pas de restituer la prononciation.
+  statut: a_verifier
+- terme: abeuradous
+  traduction: abreuvoirs
+  expression: camy des abeuradous
+  commentaire: Le texte traduit l'expression par le contexte d'un chemin précédant
+    la Fountaurio. Forme et graphie à confronter aux usages occitans locaux.
+  statut: a_verifier
+- terme: camy
+  traduction: chemin
+  expression: camy des abeuradous
+  commentaire: Forme occitane correspondant ici à « chemin ». Graphie à harmoniser
+    avec la norme retenue pour le glossaire.
+  statut: provisoire
+- terme: foun
+  traduction: source, fontaine
+  expression: La foun dé Carmé
+  commentaire: Le chapitre indique que cette forme a été raccourcie en « La Fon ».
+  statut: provisoire
+- terme: ròc
+  traduction: rocher, roc
+  expression: ròc de la Capélanyé
+  commentaire: Le texte identifie cette forme dans le nom du ruisseau de la Chapelaine.
+  statut: provisoire
+- terme: Capélanyé
+  traduction: chapellenie (selon l'explication donnée dans le chapitre)
+  expression: ròc de la Capélanyé
+  commentaire: Interprétation fournie par l'auteur ; forme exacte et analyse linguistique
+    à vérifier.
+  statut: a_verifier
+- terme: jurgue
+  traduction: Je ne sais pas.
+  commentaire: Le texte désigne ainsi l'animal échangé contre une vache. L'espèce ou le sens local exact n'est pas établi par le passage ; à vérifier dans les sources dialectales.
+  statut: non_resolu
+- terme: madage
+  traduction: Peut-être « masage » ou forme locale apparentée ; sens exact non établi.
+  expression: madage d'Ourtiguet
+  commentaire: Conserver la graphie du manuscrit tant que la lecture originale n'a pas été vérifiée.
+  statut: non_resolu
+- terme: lou prat sacrat
+  traduction: le pré sacré
+  expression: true
+  commentaire: Traduction donnée en note dans le chapitre. Graphie et forme dialectale à confronter aux sources
+    locales.
+  statut: à_verifier
+- terme: lou cremàdis
+  traduction: le brûlis
+  expression: true
+  commentaire: Traduction donnée en note par l'auteur ; conserver l'accentuation transcrite.
+  statut: à_verifier
+- terme: la foun dé l'escudèlo
+  traduction: la fontaine de l'écuelle
+  expression: true
+  commentaire: Forme citée aux environs de Massals ; graphie à vérifier.
+  statut: à_verifier
+- terme: la foun blanco dé carmé
+  traduction: la fontaine blanche de Carmaux
+  expression: true
+  commentaire: Traduction fournie dans la note du texte ; le référent de « Carmé » reste à contrôler.
+  statut: à_verifier
+- terme: la fon dal loup mort
+  traduction: la fontaine du loup mort
+  expression: true
+  commentaire: Forme citée dans les abords immédiats d'Alban ; graphie à vérifier.
+  statut: à_verifier
+- terme: lou piots del Boucaillou
+  traduction: le puits ou la colline du petit bouc
+  expression: true
+  commentaire: 'La note de l''auteur propose deux interprétations (« puits » ou « colline ») : ne pas trancher sans
+    étude linguistique et topographique.'
+  statut: non_resolu

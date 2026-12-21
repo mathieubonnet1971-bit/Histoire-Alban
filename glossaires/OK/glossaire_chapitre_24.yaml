@@ -1,0 +1,54 @@
+- terme: Claverie
+  definition: Circonscription ecclésiastique et administrative mentionnée dans le chapitre ; son organisation précise à Alban reste à documenter.
+  statut: a_verifier
+- terme: District ecclésiastique
+  definition: Territoire placé sous une autorité ou une organisation ecclésiastique commune.
+  statut: provisoire
+- terme: Vicaire forain
+  definition: Prêtre chargé d'une fonction de coordination ou de représentation ecclésiastique sur un territoire extérieur à sa seule paroisse.
+  statut: a_verifier
+- terme: Archiprêtre
+  definition: Prêtre titulaire d'une fonction de responsabilité ecclésiastique sur un territoire comprenant plusieurs paroisses.
+  statut: provisoire
+- terme: Doyenné
+  definition: Circonscription regroupant plusieurs paroisses sous la responsabilité d'un doyen.
+  statut: provisoire
+- terme: Chambre d'Alban
+  definition: Expression employée dans le texte pour désigner une circonscription ou entité locale ; sens institutionnel exact à établir.
+  statut: a_verifier
+- terme: Arrentement
+  definition: Mise à ferme ou location d'un bien ou d'un revenu, généralement contre le paiement d'une somme convenue.
+  statut: a_verifier
+- terme: Écu
+  definition: Ancienne monnaie de compte ou monnaie métallique dont la valeur a varié selon les périodes.
+  statut: provisoire
+- terme: Cadastre
+  definition: Document décrivant les propriétés foncières et leur répartition ; ici, le registre de 1598 est utilisé pour localiser des éléments du village.
+  statut: provisoire
+- terme: Feu
+  definition: Unité de dénombrement correspondant à un foyer ou ménage, et non nécessairement à une personne.
+  statut: provisoire
+- terme: Forain
+  definition: Dans le contexte du dénombrement local, personne ou foyer établi hors du centre du village ; le sens exact dépend du document cité.
+  statut: a_verifier
+- terme: Consulat
+  definition: Institution municipale d'Ancien Régime administrée par des consuls.
+  statut: provisoire
+- terme: Moulin drapier
+  definition: Moulin équipé pour certaines opérations de transformation des étoffes, notamment le foulage.
+  statut: provisoire
+- terme: Moulin à blé
+  definition: Moulin destiné à moudre les céréales pour produire de la farine.
+  statut: provisoire
+- terme: Aliéner
+  definition: Transférer ou céder un bien ou un droit à une autre personne.
+  statut: provisoire
+- terme: Pré paroissial
+  definition: Pré appartenant à la paroisse ou affecté à ses revenus.
+  statut: provisoire
+- terme: Baronnie
+  definition: Seigneurie ou territoire relevant du titre et des droits d'un baron.
+  statut: provisoire
+- terme: Édit de paix
+  definition: Texte royal destiné à rétablir ou organiser la paix après les conflits religieux.
+  statut: provisoire

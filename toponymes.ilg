@@ -73,8 +73,11 @@ Scanning input file toponymes.idx....
    -- Illegal null field.
 !! Input index error (file = toponymes.idx, line = 166):
    -- Illegal null field.
-done (265 entries accepted, 34 rejected).
-Sorting entries.....done (2279 comparisons).
-Generating output file toponymes.ind....done (210 lines written, 0 warnings).
+
+!! Input index error (file = toponymes.idx, line = 414):
+   -- Illegal null field.
+done (675 entries accepted, 35 rejected).
+Sorting entries........done (6850 comparisons).
+Generating output file toponymes.ind....done (386 lines written, 0 warnings).
 Output written in toponymes.ind.
 Transcript written in toponymes.ilg.

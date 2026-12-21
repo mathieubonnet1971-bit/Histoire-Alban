@@ -1,0 +1,101 @@
+titre: 'Glossaire du chapitre 17 — Alban au XVIe siècle : les de Moret et les fondations religieuses'
+langue: fr
+entrees:
+- terme: Chapellenie
+  definition: Fondation religieuse dotée de biens ou de revenus destinés à assurer le financement d'un service religieux, notamment la célébration de messes.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre évoque la chapellenie Saint-Laurent et les revenus affectés aux messes pour la famille de Moret.
+- terme: Chapelain
+  definition: Ecclésiastique chargé de desservir une chapellenie ou d'assurer le service religieux qui lui est attaché.
+  domaine: Vocabulaire religieux
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre parle d'une chapellenie, mais ne désigne pas explicitement son chapelain.
+- terme: Prieur
+  definition: Religieux ou ecclésiastique placé à la tête d'un prieuré ou titulaire d'une fonction liée à celui-ci ; le sens précis dépend de l'organisation locale.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Plusieurs personnes sont mentionnées comme prieurs de Notre-Dame d'Alban.
+- terme: Bénéfice ecclésiastique
+  definition: Fonction ou charge ecclésiastique à laquelle sont attachés des revenus ou des biens destinés à assurer la subsistance de son titulaire.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le texte emploie le terme « bénéficiaire » à propos de Jean de Moret et de Sainte-Cécile d'Albi ; le statut exact doit être vérifié dans la source.
+- terme: Rectorie
+  definition: Terme ancien désignant vraisemblablement une fonction, une charge ou un bénéfice attaché à une église ou à une paroisse.
+  domaine: Institutions ecclésiastiques
+  chapitres:
+  - 17
+  statut: a_verifier
+  remarque: Le texte mentionne la « Rectorie du Puy Saint Georges », près de Valdériès, que Jean de Moret aurait donnée à ferme en 1529. Le sens institutionnel précis du terme n'est pas établi ici.
+- terme: Arrentement
+  definition: Mise à ferme d'un bien, d'un revenu ou d'un droit, généralement contre le paiement d'une somme ou d'une rente convenue.
+  domaine: Vocabulaire foncier et juridique
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre indique que Jean de Moret « arrente » la rectorie du Puy Saint Georges en 1529.
+- terme: Prévôt
+  definition: Titulaire d'une fonction dont les attributions peuvent être administratives, judiciaires ou ecclésiastiques selon l'institution et l'époque.
+  domaine: Institutions et fonctions
+  chapitres:
+  - 17
+  statut: a_verifier
+  remarque: Le texte qualifie un membre de la famille de Moret de prévôt de Saint-Salvy d'Albi en 1604 ; la nature exacte de cette prévôté reste à préciser.
+- terme: Rente
+  definition: Revenu périodique dû en vertu d'un droit, d'un contrat ou d'une obligation, parfois prélevé sur les revenus d'un bien ou d'une institution.
+  domaine: Vocabulaire économique et juridique
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le passage de 1604 évoque une rente de 50 écus d'or à prendre sur les revenus de deux prieurés.
+- terme: Livre
+  definition: Unité monétaire et unité de compte utilisée sous l'Ancien Régime ; sa valeur dépend de l'époque et du système monétaire considéré.
+  domaine: Histoire économique et monétaire
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre mentionne une somme de 400 livres en 1529 ; il ne précise pas ici la nature exacte de la livre concernée.
+- terme: Écu
+  definition: Nom de plusieurs monnaies d'or, d'argent ou unités de compte utilisées à différentes périodes ; sa valeur varie selon l'époque et le contexte.
+  domaine: Histoire économique et monétaire
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre mentionne un cheval acheté pour 55 écus et une rente de 50 écus d'or en 1604.
+- terme: Cadastre
+  definition: Document administratif décrivant et identifiant les propriétés foncières d'un territoire, notamment pour leur délimitation et leur imposition.
+  domaine: Administration et foncier
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le texte évoque la révision du cadastre en 1945 et la transcription de plusieurs noms de lieux.
+- terme: Occitan languedocien
+  definition: Variété de la langue occitane traditionnellement parlée dans le Languedoc.
+  domaine: Langues et patrimoine linguistique
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: L'auteur reproche aux administrateurs chargés de la révision cadastrale de ne pas connaître le parler local.
+- terme: Rec
+  definition: Terme occitan désignant un ruisseau ou un petit cours d'eau.
+  domaine: Toponymie et vocabulaire occitan
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le chapitre donne explicitement « rec » comme équivalent de « ruisseau » dans le nom « rec de la Cappélanyé ».
+- terme: Vocable
+  definition: Nom sous lequel une église, une chapelle ou un établissement religieux est placé sous le patronage d'un saint ou d'une figure sacrée.
+  domaine: Vocabulaire religieux
+  chapitres:
+  - 17
+  statut: provisoire
+  remarque: Le terme apparaît dans le passage consacré aux noms de lieux et aux déformations relevées lors de la révision cadastrale ; son emploi exact dans cette phrase est à interpréter avec prudence.

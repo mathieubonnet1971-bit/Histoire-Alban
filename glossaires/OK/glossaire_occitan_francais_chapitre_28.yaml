@@ -1,0 +1,233 @@
+# Glossaire occitan–français — chapitre 28
+# Les traductions reprises du chapitre sont conservées.
+# Les formes dont le sens exact n'est pas assuré sont signalées comme telles.
+# Les noms de lieux sont à traiter en priorité dans le glossaire étymologique.
+
+- entree: puech
+  traduction: hauteur ; colline ; sommet
+  commentaire: >
+    Terme occitan fréquent dans la toponymie. Le sens précis dépend du relief
+    désigné.
+  statut: a_verifier
+
+- entree: fumut
+  expression: puech fumut
+  traduction: hauteur fumante ; hauteur enfumée
+  commentaire: >
+    Traduction indicative. Le sens local de l'adjectif et la graphie exacte
+    restent à confirmer.
+  statut: a_verifier
+
+- entree: roque
+  expression: Roque fumade
+  traduction: roche ; rocher
+  commentaire: >
+    Élément toponymique occitan. L'expression complète est à examiner dans
+    le glossaire étymologique.
+  statut: a_verifier
+
+- entree: corno
+  expression: Corno bén
+  traduction: corne ; pointe ; éperon (sens possible selon le relief)
+  commentaire: >
+    Le sens de corno dans ce nom de lieu n'est pas établi par le seul extrait.
+  statut: a_verifier
+
+- entree: bén
+  expression: Corno bén ; Puech de Buffo-bén
+  traduction: bien ; bon
+  commentaire: >
+    Valeur exacte à déterminer selon la construction et la prononciation
+    locale des expressions.
+  statut: a_verifier
+
+- entree: buffo
+  expression: Buffo-bén
+  traduction: souffler (sens verbal possible)
+  commentaire: >
+    Interprétation indicative ; le composé Buffo-bén demande une vérification
+    dans la forme dialectale locale.
+  statut: a_verifier
+
+- entree: canta
+  expression: Cantelauze ; Canti-grèl
+  traduction: chanter
+  commentaire: >
+    Élément verbal présent dans les deux noms, selon l'explication donnée
+    dans le chapitre.
+  statut: a_verifier
+
+- entree: alauza
+  expression: Cantelauze
+  traduction: alouette
+  commentaire: >
+    Le chapitre interprète Cantelauze comme « chante alouette ».
+  statut: a_verifier
+
+- entree: grèl
+  expression: Canti-grèl
+  traduction: grillon
+  commentaire: >
+    Traduction donnée dans le chapitre : « chante grillon ».
+  statut: a_verifier
+
+- entree: rana
+  expression: Cantarrano
+  traduction: grenouille
+  commentaire: >
+    Interprétation suggérée par le chapitre ; la forme exacte et la segmentation
+    du composé restent à vérifier.
+  statut: a_verifier
+
+- entree: estournial
+  expression: prat aux estournials
+  traduction: étourneau
+  commentaire: >
+    Estournial est rapproché du français étourneau. Prat signifie pré.
+    L'expression complète peut donc se comprendre comme « pré aux étourneaux ».
+  statut: a_verifier
+
+- entree: prat
+  expression: prat aux estournials
+  traduction: pré ; prairie
+  commentaire: >
+    Forme occitane correspondant au français pré.
+  statut: a_verifier
+
+- entree: casse
+  expression: Casse lou
+  traduction: chêne (sens possible)
+  commentaire: >
+    Le chapitre cite cette forme parmi les noms jugés inquiétants, sans en
+    donner une traduction certaine. Ne pas retenir cette proposition sans
+    vérification dialectale.
+  statut: a_verifier
+
+- entree: comba
+  expression: combe dal boulp
+  traduction: combe ; petite vallée
+  commentaire: >
+    Forme occitane correspondant au français combe.
+  statut: a_verifier
+
+- entree: boulp
+  expression: combe dal boulp ; routaboul
+  traduction: renard
+  commentaire: >
+    Le chapitre rapproche boulp du latin vulpes. La forme occitane et sa
+    graphie locale sont à confirmer.
+  statut: a_verifier
+
+- entree: las bèssanos
+  expression: las béssanos
+  traduction: non déterminée
+  commentaire: >
+    Terme cité dans une série de noms évoquant les troupeaux, mais le chapitre
+    ne fournit pas de traduction. À conserver sans interprétation en attendant
+    une attestation locale.
+  statut: non_resolu
+
+- entree: cabra
+  traduction: chèvre
+  commentaire: >
+    Base lexicale à rapprocher des formes Cabretto et Cabrieyro. Les suffixes
+    et la valeur exacte de chaque forme restent à examiner.
+  statut: a_verifier
+
+- entree: cabrot
+  expression: plano das cabrots
+  traduction: chevreau
+  commentaire: >
+    Le chapitre rattache cette forme aux chèvres et aux troupeaux. La traduction
+    précise peut varier selon l'usage local.
+  statut: a_verifier
+
+- entree: cabretto
+  expression: Cabretto
+  traduction: petite chèvre ; chevreau (interprétation possible)
+  commentaire: >
+    Forme citée dans le chapitre. La valeur du suffixe et le sens local exact
+    restent à confirmer.
+  statut: a_verifier
+
+- entree: cabrieyro
+  expression: Cabrieyro
+  traduction: lieu lié aux chèvres (interprétation possible)
+  commentaire: >
+    Nom cité parmi les appellations évoquant les troupeaux de chèvres.
+    Traduction exacte non établie.
+  statut: a_verifier
+
+- entree: biquet
+  expression: Biquet
+  traduction: petit bouc ; chevreau
+  commentaire: >
+    Forme transparente en français régional ou en occitan francisé ; son statut
+    linguistique exact dans ce toponyme reste à préciser.
+  statut: a_verifier
+
+- entree: garric
+  expression: Al Garrio gros ; Garriquet
+  traduction: chêne
+  commentaire: >
+    Le chapitre donne explicitement le sens de chêne. Garrio et Garriquet
+    sont des formes toponymiques à conserver dans leur graphie source.
+  statut: a_verifier
+
+- entree: nespolièr
+  expression: Lou Nespouliè
+  traduction: néflier
+  commentaire: >
+    Arbre donnant les nèfles. La graphie Lou Nespouliè est celle reproduite
+    dans le chapitre.
+  statut: a_verifier
+
+- entree: ginèsta
+  expression: Ginestous ; Ginestières
+  traduction: genêt
+  commentaire: >
+    Le chapitre rattache ces deux noms au genêt. Les formes toponymiques
+    complètes relèvent aussi du glossaire étymologique.
+  statut: a_verifier
+
+- entree: claux
+  expression: al Claux magré
+  traduction: enclos ; espace clos (sens possible)
+  commentaire: >
+    Élément toponymique fréquent dans le Midi. Le sens précis de l'expression
+    complète n'est pas établi par l'extrait.
+  statut: a_verifier
+
+- entree: romegar
+  expression: Roumégarié ; Broumégayré
+  traduction: ronce ; ronciers (famille lexicale)
+  commentaire: >
+    Le chapitre associe Roumégarié à un champ de ronces et rapproche
+    Broumégayré de cette famille de mots. Les formes et nuances locales
+    restent à confirmer.
+  statut: a_verifier
+
+- entree: combo
+  expression: Combo flourido
+  traduction: combe ; vallée
+  commentaire: >
+    Forme apparentée à comba. Le chapitre traduit l'expression par « joli val
+    parfumé » ; flourido est rendu par « fleurie ».
+  statut: a_verifier
+
+- entree: florit
+  expression: flourido
+  traduction: fleuri ; en fleurs
+  commentaire: >
+    Forme féminine dans l'expression Combo flourido. Graphie locale à conserver
+    telle qu'elle apparaît dans la source.
+  statut: a_verifier
+
+- entree: ort
+  expression: Hortiguet ; Ourtiguet
+  traduction: jardin ; jardin potager (rapprochement possible)
+  commentaire: >
+    Le chapitre évoque « Notre-Dame au petit jardin » et donne les graphies
+    Hortiguet et Ourtiguet. Le rapprochement lexical est à vérifier ; les noms
+    propres sont également traités dans le glossaire étymologique.
+  statut: a_verifier

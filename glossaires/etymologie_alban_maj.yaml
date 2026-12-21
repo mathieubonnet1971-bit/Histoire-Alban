@@ -1,0 +1,437 @@
+titre: Glossaire étymologique et toponymique — Alban, chapitres 1 à 28
+echelle_confiance:
+  0: Aucune proposition étayée
+  1: Piste très fragile
+  2: Hypothèse possible
+  3: Rapprochement plausible, formes locales à vérifier
+  4: Étymologie documentée, à contrôler
+  5: Étymologie solidement établie
+entrees:
+- terme: Alban
+  nature: toponyme
+  origine_proposee: Rapprochement avec un nom de personne latin, Albanius ou Albanus ; le nom du lieu
+    pourrait désigner un domaine associé à cette personne.
+  chapitres:
+  - 1
+  - 3
+  - 4
+  - 5
+  - 6
+  niveau_confiance: 3
+  statut: hypothese_a_documenter
+  remarque: Ne permet pas d'identifier un personnage précis ni d'affirmer qu'un ALBANUS aurait fondé le
+    village ou l'église.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à contrôler.
+- terme: Albanus
+  nature: anthroponyme
+  origine_proposee: Forme latine évoquée dans le texte comme nom possible d'une personne à l'origine du
+    nom Alban.
+  chapitres:
+  - 4
+  niveau_confiance: 1
+  statut: hypothese_non_verifiee
+  remarque: Le texte présente cette identification comme une possibilité ; aucune personne précise n'est
+    attestée ici.
+  sources:
+  - Transcription du chapitre 4.
+- terme: Albigeois
+  nature: derive
+  origine_proposee: Dérivé du nom d'Albi avec le suffixe français -ois ; désigne les habitants d'Albi
+    ou, selon le contexte, ceux du territoire albigeois.
+  chapitres:
+  - 6
+  niveau_confiance: 5
+  statut: etymologie_generale
+  remarque: Dans « hérésie albigeoise », le terme relève d'un usage historique et religieux particulier.
+- terme: Ambialet
+  nature: toponyme
+  origine_proposee: ''
+  chapitres:
+  - 6
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Rechercher les formes anciennes et les études toponymiques locales.
+- terme: La Balme
+  nature: toponyme
+  origine_proposee: Rapprochement avec balma, terme ancien désignant généralement une grotte, un abri
+    sous roche ou une cavité.
+  chapitres:
+  - 6
+  niveau_confiance: 3
+  statut: sens_lexical_a_confirmer_localement
+  remarque: Le sens général du terme ne démontre pas la configuration du lieu cité dans le chapitre.
+  sources:
+  - Études générales de toponymie occitane ; référence locale à établir.
+- terme: La Besse
+  nature: toponyme
+  origine_proposee: ''
+  chapitres:
+  - 5
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Ne pas retenir d'explication sans forme ancienne ni source locale.
+- terme: Castres
+  nature: toponyme
+  origine_proposee: Rapprochement avec le latin castra, pluriel de castrum, désignant un camp ou un lieu
+    fortifié.
+  chapitres:
+  - 5
+  niveau_confiance: 4
+  statut: etymologie_documentee_a_recontroler
+  remarque: Vérifier les formes et leur datation dans l'ouvrage de référence.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954.
+- terme: Fraysse
+  nature: toponyme
+  origine_proposee: Rapprochement avec l'occitan fraisse, « frêne » ; le nom peut désigner l'arbre ou
+    un lieu caractérisé par sa présence.
+  chapitres:
+  - 28
+  niveau_confiance: 4
+  statut: exemple_hors_chapitres_1_a_6
+  remarque: Ajouté comme exemple demandé ; ce nom n'a pas été repéré dans les six premiers chapitres.
+    Le chapitre 28 cite « Frayssé » comme lieu où Armand Dupuy exerce comme notaire en 1688 ; identité
+    avec le toponyme Fraysse à confirmer.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à contrôler.
+- terme: Ginestous
+  nature: toponyme
+  origine_proposee: Rapprochement probable avec l'occitan ginèsta, « genêt » ; le nom pourrait désigner
+    un lieu où les genêts abondent.
+  chapitres:
+  - 6
+  - 28
+  niveau_confiance: 3
+  statut: hypothese_a_confirmer_par_formes_anciennes
+  remarque: Le rapprochement lexical est plausible, mais la forme ancienne du Ginestous cité reste à rechercher.
+    Le chapitre 28 le rapproche explicitement du genêt.
+  sources:
+  - Ressources de toponymie occitane ; référence locale à établir.
+- terme: Lombers
+  nature: toponyme
+  origine_proposee: ''
+  chapitres:
+  - 6
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Étymologie non établie dans le présent dossier.
+- terme: Malagousse
+  nature: toponyme
+  origine_proposee: ''
+  chapitres:
+  - 5
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Nom mentionné dans l'acte de vente de vigne de 1537 ; rechercher les formes dans les archives
+    notariales et le cadastre.
+  sources:
+  - Archives notariales d'Albi, référence citée dans le texte à préciser.
+- terme: La Mouline à Fer
+  nature: toponyme
+  origine_proposee: La forme évoque possiblement une installation de mouture ou de travail du fer, mais
+    cette interprétation n'est pas démontrée.
+  chapitres:
+  - 5
+  niveau_confiance: 1
+  statut: hypothese_a_verifier
+  remarque: Conserver la graphie exacte des documents ; le texte comporte aussi « Mouline à fer ».
+  sources:
+  - Transcription du chapitre 5 ; archives notariales à consulter.
+- terme: Négremont
+  nature: toponyme
+  origine_proposee: Interprétation proposée comme « mont noir », avec un premier élément apparenté à l'occitan
+    negre (« noir ») et mont.
+  chapitres:
+  - 5
+  niveau_confiance: 4
+  statut: etymologie_documentee_a_recontroler
+  remarque: Vérifier la forme ancienne et l'analyse dans l'ouvrage de référence.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954.
+- terme: Nougaret
+  nature: toponyme
+  origine_proposee: Rapprochement possible avec la famille occitane de noguièr (« noyer ») et des formes
+    désignant un lieu planté de noyers.
+  chapitres:
+  - 5
+  - 6
+  niveau_confiance: 2
+  statut: hypothese_a_documenter
+  remarque: Le rapprochement lexical ne prouve pas l'origine du lieu précis ; rechercher les formes anciennes
+    de Nougaret.
+  sources:
+  - Frédéric Mistral, Lou Tresor dóu Felibrige, entrée nogaret ; référence à contrôler.
+- terme: Outiguet / Ourtiguet
+  nature: toponyme
+  origine_proposee: Rapprochement proposé avec l'occitan ortiga, « ortie », et un suffixe diminutif ou
+    collectif.
+  chapitres:
+  - 5
+  niveau_confiance: 3
+  statut: variante_graphique_a_verifier
+  remarque: Le texte porte Outiguet ; une forme Ourtiguet est également signalée. Vérifier les graphies
+    anciennes et l'identité du lieu.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à retrouver.
+- terme: Parrot
+  nature: toponyme
+  origine_proposee: ''
+  chapitres:
+  - 5
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Employé comme repère pour situer Malagousse ; aucune origine n'est établie ici.
+- terme: Peyre-Augé
+  nature: toponyme
+  origine_proposee: Le premier élément Peyre peut être rapproché de l'occitan peira, « pierre ». Le second
+    élément Augé reste inexpliqué.
+  chapitres:
+  - 2
+  niveau_confiance: 2
+  statut: analyse_partielle
+  remarque: Ne pas étendre l'explication de Peyre à l'ensemble du composé sans formes anciennes.
+  sources:
+  - Transcription du chapitre 2 ; formes anciennes à rechercher.
+- terme: Puech fumut
+  nature: toponyme
+  origine_proposee: Le chapitre rapproche cette forme de l’idée de « puech fumé » ou « colline fumante
+    ». Le sens exact de fumut et la forme occitane sous-jacente restent à établir.
+  chapitres:
+  - 28
+  niveau_confiance: 1
+  statut: hypothese_lexicale_a_verifier
+  remarque: Interprétation suggérée par le contexte du passage ; aucune forme ancienne ni source lexicographique
+    n’est fournie.
+- terme: Roque fumade
+  nature: toponyme
+  origine_proposee: Le texte associe fumade à la fumée ; l’ensemble pourrait évoquer une « roche fumante
+    » ou un lieu marqué par la fumée.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: hypothese_lexicale_a_verifier
+  remarque: Le sens précis de l’adjectif et l’histoire du lieu ne sont pas établis dans le chapitre.
+- terme: Corno bén
+  nature: toponyme
+  origine_proposee: Forme citée dans le groupe des noms associés à la fumée et au vent, mais sans traduction
+    explicite.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Ne pas proposer de traduction sans formes anciennes et analyse linguistique.
+- terme: Puech de Buffo-bén
+  nature: toponyme
+  origine_proposee: Le nom est rapproché dans le chapitre du thème du vent ; sa segmentation et son sens
+    littéral ne sont pas explicités.
+  chapitres:
+  - 28
+  niveau_confiance: 1
+  statut: hypothese_a_documenter
+  remarque: La traduction exacte de Buffo-bén reste à vérifier en occitan local.
+- terme: Cantelauze
+  nature: toponyme
+  origine_proposee: Le chapitre propose la lecture occitane « chante alouette ».
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: interpretation_de_l_auteur_a_verifier
+  remarque: Rapprochement séduisant, mais il faut contrôler la forme ancienne, la segmentation et les
+    évolutions phonétiques.
+- terme: Canti-grèl
+  nature: toponyme
+  origine_proposee: Le chapitre propose la lecture « chante grillon ».
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: interpretation_de_l_auteur_a_verifier
+  remarque: Traduction rapportée par l’auteur ; forme occitane et analyse à confronter aux usages locaux.
+- terme: Cantarrano
+  nature: toponyme
+  origine_proposee: Le chapitre rapproche ce nom du chant de la grenouille ; la segmentation exacte n’est
+    pas donnée.
+  chapitres:
+  - 28
+  niveau_confiance: 1
+  statut: hypothese_a_documenter
+  remarque: Conserver la graphie citée. La forme occitane et l’étymologie restent à établir.
+- terme: Prat aux estournials
+  nature: toponyme
+  origine_proposee: Nom associant prat (« pré ») à estournials, forme rapprochée des étourneaux.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: hypothese_lexicale_a_verifier
+  remarque: La forme est rapportée dans le chapitre ; vérifier la graphie et la langue de la forme ancienne.
+- terme: Puech de la Colombe
+  nature: toponyme
+  origine_proposee: Toponyme descriptif associant puech (« hauteur, colline ») à colombe.
+  chapitres:
+  - 28
+  niveau_confiance: 3
+  statut: sens_lexical_probable
+  remarque: Le sens des éléments est transparent dans la forme française donnée ; l’origine historique
+    du nom n’est pas documentée.
+- terme: Casse lou
+  nature: toponyme
+  origine_proposee: Forme citée parmi les noms jugés inquiétants par l’auteur, sans traduction certaine.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Ne pas déduire le sens de la seule graphie retranscrite.
+- terme: Combe dal boulp
+  nature: toponyme
+  origine_proposee: Le chapitre semble rapprocher boulp du renard et donne le latin vulpes comme parallèle
+    lexical.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: rapprochement_lexical_a_verifier
+  remarque: Le sens de boulp est proposé par l’auteur ; vérifier la forme occitane exacte et la construction
+    dal.
+- terme: Routaboul
+  nature: toponyme
+  origine_proposee: L’auteur rapproche le second élément de boulp / renard et du latin vulpes ; l’ensemble
+    du composé n’est pas expliqué.
+  chapitres:
+  - 28
+  niveau_confiance: 1
+  statut: hypothese_a_documenter
+  remarque: La graphie est donnée comme ancienne (« comme on écrit alors »). Rechercher les formes cadastrales
+    et notariales.
+- terme: Las béssanos
+  nature: toponyme
+  origine_proposee: Cité dans le groupe de noms évoquant les troupeaux, mais sans traduction explicite.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Ne pas assimiler à un nom d’animal précis sans source lexicale.
+- terme: Cabretto
+  nature: toponyme
+  origine_proposee: Rapprochement lexical possible avec cabreta, « petite chèvre » en occitan.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: rapprochement_lexical_a_verifier
+  remarque: Le chapitre le classe parmi les noms évoquant les troupeaux de chèvres ; forme et sens local
+    à vérifier.
+- terme: Cabrieyro
+  nature: toponyme
+  origine_proposee: Rapprochement possible avec une forme occitane liée à cabra (« chèvre ») et à un lieu
+    d’élevage ou de garde des chèvres.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: hypothese_lexicale_a_verifier
+  remarque: L’interprétation précise dépend de la forme dialectale et de la morphologie locale.
+- terme: Biquet
+  nature: toponyme
+  origine_proposee: Le chapitre le place parmi les noms évoquant les troupeaux ; le rapprochement avec
+    « biquet », jeune bouc ou chevreau en français familier, reste à contrôler.
+  chapitres:
+  - 28
+  niveau_confiance: 1
+  statut: hypothese_a_documenter
+  remarque: La forme pourrait être française ou francisée ; ne pas en déduire automatiquement une origine
+    occitane.
+- terme: Bichoutel
+  nature: toponyme
+  origine_proposee: Nom cité dans le groupe des appellations pastorales, sans explication étymologique
+    explicite.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: La proximité dans la liste ne suffit pas à établir un rapport avec biquet ou cabra.
+- terme: Plano das cabrots
+  nature: toponyme
+  origine_proposee: Forme occitane que le chapitre rapproche de « la plaine des cabris / chevreaux ».
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: interpretation_lexicale_a_verifier
+  remarque: Vérifier la graphie dialectale cabrots et le sens local de plano.
+- terme: Al Garrio gros
+  nature: toponyme
+  origine_proposee: L’auteur rapproche garrio du chêne et gros de « gros » ; l’ensemble pourrait désigner
+    un gros chêne ou un lieu caractérisé par cet arbre.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: hypothese_lexicale_a_verifier
+  remarque: La forme exacte et le terme occitan correspondant à garrio restent à contrôler.
+- terme: Garriquet
+  nature: toponyme
+  origine_proposee: Le chapitre propose la traduction « chêne petit ».
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: interpretation_de_l_auteur_a_verifier
+  remarque: Rapprochement rapporté par l’auteur ; vérifier la forme ancienne et le suffixe.
+- terme: Lou Nespouliè
+  nature: toponyme
+  origine_proposee: Rapprochement avec le néflier, arbre donnant les nèfles.
+  chapitres:
+  - 28
+  niveau_confiance: 3
+  statut: sens_lexical_probable
+  remarque: Le sens végétal est indiqué par l’auteur ; graphie occitane à confronter aux formes locales.
+- terme: Ginestières
+  nature: toponyme
+  origine_proposee: Rapprochement avec ginèsta / ginesta, « genêt » ; le nom peut désigner un lieu où
+    les genêts poussent.
+  chapitres:
+  - 28
+  niveau_confiance: 3
+  statut: hypothese_lexicale_a_confirmer
+  remarque: À rapprocher de l’entrée Ginestous déjà présente ; vérifier les formes anciennes des deux
+    lieux.
+- terme: Al Claux magré
+  nature: toponyme
+  origine_proposee: Forme citée sans traduction assurée ; le chapitre la présente comme une appellation
+    pittoresque.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Ne pas confondre avec une interprétation fondée sur la seule ressemblance sonore.
+- terme: Roumégarié
+  nature: toponyme
+  origine_proposee: L’auteur le rapproche de roumèga / ronce et l’explique par l’idée d’un champ de ronces.
+  chapitres:
+  - 28
+  niveau_confiance: 3
+  statut: rapprochement_lexical_a_confirmer
+  remarque: Rapprochement plausible à contrôler dans les formes dialectales et anciennes.
+- terme: Broumégayré
+  nature: toponyme
+  origine_proposee: Le chapitre établit un jeu de mots avec Roumégarié et l’idée de ronces ; aucune étymologie
+    propre n’est fournie.
+  chapitres:
+  - 28
+  niveau_confiance: 0
+  statut: non_elucide
+  remarque: Le rapprochement humoristique avec le nom du chroniqueur du Tarn Libre ne constitue pas une
+    preuve étymologique.
+- terme: Combo flourido
+  nature: toponyme
+  origine_proposee: Forme occitane traduite dans le chapitre par « joli val parfumé » ; les éléments semblent
+    évoquer une combe fleurie.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: traduction_de_l_auteur_a_verifier
+  remarque: Vérifier la graphie, notamment combo / comba, et le sens exact de flourido dans le parler
+    local.
+- terme: Notre-Dame d’Hortiguet
+  nature: toponyme
+  origine_proposee: Forme ancienne ou variante graphique citée par l’auteur pour désigner Notre-Dame d’Ourtiguet.
+  chapitres:
+  - 28
+  niveau_confiance: 2
+  statut: variante_graphique_a_documenter
+  remarque: Le chapitre attribue cette graphie à Armand Dupuy, notaire du Frayssé, en 1688. La relation
+    avec Ourtiguet est rapportée par l’auteur ; conserver les deux formes.
