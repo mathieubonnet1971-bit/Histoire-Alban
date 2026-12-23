@@ -1,9 +1,9 @@
 This is makeindex, version 2.17 [TeX Live 2023] (kpathsea + Thai support).
 Scanning input file toponymes.idx....
-!! Input index error (file = toponymes.idx, line = 433):
+!! Input index error (file = toponymes.idx, line = 434):
    -- Illegal null field.
-done (728 entries accepted, 1 rejected).
-Sorting entries........done (7363 comparisons).
-Generating output file toponymes.ind....done (398 lines written, 0 warnings).
+done (729 entries accepted, 1 rejected).
+Sorting entries........done (7403 comparisons).
+Generating output file toponymes.ind....done (399 lines written, 0 warnings).
 Output written in toponymes.ind.
 Transcript written in toponymes.ilg.
