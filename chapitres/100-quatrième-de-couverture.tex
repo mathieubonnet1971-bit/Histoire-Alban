@@ -1,0 +1,73 @@
+% Empty page
+%\myemptypage
+%\clearpage
+%\thispagestyle{empty}
+
+\pagestyle{empty}
+
+\newpage 
+
+\ % The empty page
+
+\newpage
+
+
+\begin{tikzpicture}[remember picture,overlay]
+
+% Fond photographique
+\node[
+    anchor=center,
+    opacity=0.30
+] at (current page.center) {%
+    \includegraphics[
+        width=\paperwidth,
+        height=\paperheight,
+        keepaspectratio=false
+    ]{imgs/001-new-A4}%
+};
+
+% Voile léger pour la lisibilité
+\fill[
+    white,
+    opacity=0.55
+]
+(current page.south west)
+rectangle
+(current page.north east);
+
+% Texte de présentation
+\node[
+    anchor=center,
+    align=justify,
+    text width=0.72\paperwidth,
+    font=\small
+]
+at ([yshift=5.5cm]current page.center)
+{%
+    \textbf{Alban, au fil de son histoire, de ses habitants et de ses territoires.}
+
+    \medskip
+
+    Cette brochure rassemble des récits, des documents historiques, des anecdotes et des témoignages consacrés à Alban et aux localités qui l’entourent. Elle retrace les événements, les traditions et les évolutions qui ont marqué la vie de cette commune au fil des siècles.
+
+    \medskip
+
+    Des seigneuries aux bouleversements révolutionnaires, de la vie religieuse aux activités quotidiennes, des lieux-dits aux personnages qui ont marqué son histoire, ces pages font revivre un patrimoine et une mémoire locale, témoins de l'histoire d'Alban et de son territoire.\\
+
+    \begin{center}
+        \begin{tcolorbox}[width=8.5cm,opacityback=1]
+            \begin{center}
+                \ThisDocumentQR\\
+                \vspace{2mm}
+                \qrcode[height=1.8cm]{\ThisDocumentURL}\\[2mm]
+                \edition
+            \end{center}
+        \end{tcolorbox}
+    \end{center}
+
+};
+
+
+\end{tikzpicture}
+
+\clearpage

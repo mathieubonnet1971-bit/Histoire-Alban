@@ -1,9 +1,6 @@
 This is makeindex, version 2.17 [TeX Live 2023] (kpathsea + Thai support).
-Scanning input file patronymes.idx....
-!! Input index error (file = patronymes.idx, line = 107):
-   -- Illegal null field.
-done (523 entries accepted, 1 rejected).
-Sorting entries.......done (5400 comparisons).
-Generating output file patronymes.ind....done (491 lines written, 0 warnings).
+Scanning input file patronymes.idx....done (525 entries accepted, 0 rejected).
+Sorting entries.......done (5417 comparisons).
+Generating output file patronymes.ind....done (480 lines written, 0 warnings).
 Output written in patronymes.ind.
 Transcript written in patronymes.ilg.
