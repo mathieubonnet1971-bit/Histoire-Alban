@@ -1,3 +1,5 @@
+# Mise à jour des rapprochements étymologiques discutés.
+# Les hypothèses non démontrées sont conservées comme telles.
 titre: Glossaire étymologique et toponymique — Alban, chapitres 1 à 6
 echelle_confiance:
   0: Aucune proposition étayée
@@ -9,60 +11,78 @@ echelle_confiance:
 entrees:
 - terme: Alban
   nature: toponyme
-  origine_proposee: Rapprochement avec un nom de personne latin, Albanius ou Albanus ; le nom du lieu
-    pourrait désigner un domaine associé à cette personne.
+  origine_proposee: Nom de lieu probablement formé sur le nom de personne latin Albanius. Une forme ancienne,
+    Albanio, est attestée en 1382. Le nom pourrait désigner un domaine ou une propriété associé à une
+    personne portant ce nom.
   chapitres:
   - 1
   - 3
   - 4
   - 5
   - 6
-  niveau_confiance: 3
-  statut: hypothese_a_documenter
-  remarque: Ne permet pas d'identifier un personnage précis ni d'affirmer qu'un ALBANUS aurait fondé le
-    village ou l'église.
+  niveau_confiance: 4
+  statut: etymologie_documentee_a_controler
+  remarque: Le rapprochement avec Albanius est documenté par Ernest Nègre. L'identité d'un éventuel propriétaire
+    nommé Albanius ou Albanus n'est pas connue ; ne pas présenter cette personne comme historiquement
+    attestée.
   sources:
-  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à contrôler.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Alban ; forme Albanio (1382), référence et page
+    à relever sur l'exemplaire.
 - terme: Albanus
   nature: anthroponyme
-  origine_proposee: Forme latine évoquée dans le texte comme nom possible d'une personne à l'origine du
-    nom Alban.
+  origine_proposee: Forme latine de nom de personne mentionnée dans l'hypothèse relative à l'origine du
+    nom Alban. À traiter comme une forme discutée dans la notice Alban plutôt que comme une origine toponymique
+    indépendante.
   chapitres:
   - 4
   niveau_confiance: 1
-  statut: hypothese_non_verifiee
-  remarque: Le texte présente cette identification comme une possibilité ; aucune personne précise n'est
-    attestée ici.
+  statut: renvoi_vers_Alban
+  remarque: Cette forme n'est pas une seconde étymologie démontrée. Voir la notice Alban ; aucune personne
+    précise nommée Albanus n'est attestée dans le dossier.
   sources:
   - Transcription du chapitre 4.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Alban ; forme Albanio (1382).
 - terme: Albigeois
   nature: derive
-  origine_proposee: Dérivé du nom d'Albi avec le suffixe français -ois ; désigne les habitants d'Albi
-    ou, selon le contexte, ceux du territoire albigeois.
+  origine_proposee: Dérivé du nom d'Albi avec le suffixe français -ois. Désigne les habitants d'Albi ou,
+    selon le contexte, les personnes et réalités associées au territoire albigeois.
   chapitres:
   - 6
   niveau_confiance: 5
   statut: etymologie_generale
-  remarque: Dans « hérésie albigeoise », le terme relève d'un usage historique et religieux particulier.
+  remarque: Dans l'expression « hérésie albigeoise », il s'agit d'une désignation historique plus large
+    ; elle ne permet pas de conclure que les personnes ainsi désignées étaient originaires d'Albi.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Albi ; formes anciennes de la cité.
 - terme: Ambialet
   nature: toponyme
-  origine_proposee: ''
+  origine_proposee: Le nom est attesté sous les formes Ambileto (1057) et Ambiledo (1070). Une analyse
+    rapproche le premier élément ambi- de l'idée d'« autour », en relation avec la situation du village
+    et les méandres du Tarn. Une autre interprétation propose un second élément gaulois ledo, parfois
+    compris comme « reflux » ou « marée ». L'analyse complète reste discutée.
   chapitres:
   - 6
-  niveau_confiance: 0
-  statut: non_elucide
-  remarque: Rechercher les formes anciennes et les études toponymiques locales.
+  niveau_confiance: 3
+  statut: hypotheses_concurrentes
+  remarque: Les formes anciennes sont à distinguer des interprétations proposées. Ne pas présenter l'explication
+    géographique ou l'analyse par le gaulois ledo comme définitivement établie.
+  sources:
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Ambialet ; formes Ambileto (1057) et Ambiledo
+    (1070).
+  - Dictionnaire des communes du Tarn, Archives départementales du Tarn, notice Ambialet ; interprétation
+    à contrôler dans l'ouvrage.
 - terme: La Balme
   nature: toponyme
-  origine_proposee: Rapprochement avec balma, terme ancien désignant généralement une grotte, un abri
-    sous roche ou une cavité.
+  origine_proposee: Nom rapproché de l'ancien terme balma, désignant une cavité naturelle, une grotte
+    ou un abri sous roche.
   chapitres:
   - 6
   niveau_confiance: 3
   statut: sens_lexical_a_confirmer_localement
-  remarque: Le sens général du terme ne démontre pas la configuration du lieu cité dans le chapitre.
+  remarque: Le sens lexical est attesté dans la toponymie régionale, mais il ne démontre pas que le lieu-dit
+    concerné corresponde effectivement à une grotte ou à un abri. Localisation et formes anciennes à rechercher.
   sources:
-  - Études générales de toponymie occitane ; référence locale à établir.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Balme / balma ; page à relever.
 - terme: La Besse
   nature: toponyme
   origine_proposee: ''
@@ -70,39 +90,49 @@ entrees:
   - 5
   niveau_confiance: 0
   statut: non_elucide
-  remarque: Ne pas retenir d'explication sans forme ancienne ni source locale.
+  remarque: Aucune forme ancienne ni source locale suffisamment précise n'a été retrouvée. Ne pas proposer
+    de rapprochement lexical sur la seule ressemblance de la forme.
+  sources: []
 - terme: Castres
   nature: toponyme
-  origine_proposee: Rapprochement avec le latin castra, pluriel de castrum, désignant un camp ou un lieu
-    fortifié.
+  origine_proposee: Du latin castra, pluriel de castrum, désignant un camp ou un établissement fortifié.
+    Les formes S. Benedicti Castrensis (961) et Castras (1069) sont relevées pour Castres.
   chapitres:
   - 5
-  niveau_confiance: 4
-  statut: etymologie_documentee_a_recontroler
-  remarque: Vérifier les formes et leur datation dans l'ouvrage de référence.
+  niveau_confiance: 5
+  statut: etymologie_documentee
+  remarque: Le rapprochement avec castra est documenté par les formes anciennes. La traduction doit être
+    comprise dans le contexte historique du site et de son développement.
   sources:
-  - Ernest Nègre, Les noms de lieux du Tarn, 1954.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Castres ; formes S. Benedicti Castrensis (961)
+    et Castras (1069).
 - terme: Fraysse
   nature: toponyme
-  origine_proposee: Rapprochement avec l'occitan fraisse, « frêne » ; le nom peut désigner l'arbre ou
-    un lieu caractérisé par sa présence.
+  origine_proposee: Forme probablement apparentée à l'occitan fraisse, « frêne ». Le nom pourrait désigner
+    un arbre isolé ou un lieu caractérisé par la présence de frênes.
   chapitres: []
   niveau_confiance: 4
-  statut: exemple_hors_chapitres_1_a_6
-  remarque: Ajouté comme exemple demandé ; ce nom n'a pas été repéré dans les six premiers chapitres.
+  statut: rapprochement_lexical_a_confirmer_localement
+  remarque: Des formes comparables sont relevées dans le Tarn, notamment Le Frayssé et Fraissé à Viane.
+    Fraysse ayant été ajouté comme exemple hors des chapitres 1 à 6, vérifier qu'il désigne bien le lieu
+    envisagé et ne pas lui attribuer automatiquement l'étymologie d'autres lieux homonymes.
   sources:
-  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à contrôler.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrées Le Frayssé et Fraissé (Viane) ; pages à relever.
 - terme: Ginestous
   nature: toponyme
-  origine_proposee: Rapprochement probable avec l'occitan ginèsta, « genêt » ; le nom pourrait désigner
-    un lieu où les genêts abondent.
+  origine_proposee: Nom pouvant être rapproché de l'occitan ginèsta, « genêt », avec une formation évoquant
+    un lieu où cet arbuste abonde.
   chapitres:
   - 6
-  niveau_confiance: 3
-  statut: hypothese_a_confirmer_par_formes_anciennes
-  remarque: Le rapprochement lexical est plausible, mais la forme ancienne du Ginestous cité reste à rechercher.
-  sources:
-  - Ressources de toponymie occitane ; référence locale à établir.
+  niveau_confiance: 2
+  statut: hypothese_a_documenter
+  remarque: Le rapprochement lexical est plausible, mais les formes anciennes du Ginestous d'Alban restent
+    à rechercher. Une origine anthroponymique ne peut être écartée en l'état des connaissances. Ne pas
+    confondre la mention du hameau dans les documents administratifs avec une preuve étymologique.
+  sources: &id001
+  - Ressources de toponymie occitane à préciser ; formes anciennes locales à rechercher.
+  - Dictionnaire des communes du Tarn, Archives départementales du Tarn, notice Alban ; mention du hameau
+    à contrôler.
 - terme: Lombers
   nature: toponyme
   origine_proposee: ''
@@ -110,7 +140,9 @@ entrees:
   - 6
   niveau_confiance: 0
   statut: non_elucide
-  remarque: Étymologie non établie dans le présent dossier.
+  remarque: Aucune analyse suffisamment étayée n'a été retenue. Rechercher les formes anciennes et leur
+    évolution phonétique avant toute interprétation.
+  sources: []
 - terme: Malagousse
   nature: toponyme
   origine_proposee: ''
@@ -118,57 +150,68 @@ entrees:
   - 5
   niveau_confiance: 0
   statut: non_elucide
-  remarque: Nom mentionné dans l'acte de vente de vigne de 1537 ; rechercher les formes dans les archives
-    notariales et le cadastre.
+  remarque: Le nom est attesté dans le dossier comme nom de lieu et de cours d'eau, mais son origine n'est
+    pas établie. Rechercher les formes anciennes dans les documents cadastraux, actes notariés et archives
+    locales.
   sources:
-  - Archives notariales d'Albi, référence citée dans le texte à préciser.
+  - Archives notariales d'Albi, acte de vente de vigne de 1537 cité dans le chapitre ; référence précise
+    à retrouver.
+  - Dictionnaire des communes du Tarn, Archives départementales du Tarn, mention de Malagousse ; entrée
+    à contrôler.
 - terme: La Mouline à Fer
   nature: toponyme
-  origine_proposee: La forme évoque possiblement une installation de mouture ou de travail du fer, mais
-    cette interprétation n'est pas démontrée.
+  origine_proposee: Nom évoquant une installation liée au travail du fer. Le terme mouline peut désigner,
+    dans le vocabulaire régional, un établissement industriel ou métallurgique ; la nature exacte de l'installation
+    n'est toutefois pas démontrée par le seul nom.
   chapitres:
   - 5
-  niveau_confiance: 1
-  statut: hypothese_a_verifier
-  remarque: Conserver la graphie exacte des documents ; le texte comporte aussi « Mouline à fer ».
+  niveau_confiance: 2
+  statut: hypothese_historique_a_verifier
+  remarque: Conserver les graphies relevées dans les documents. Vérifier dans le contexte du chapitre,
+    les archives et les documents fonciers s'il s'agit effectivement d'un établissement métallurgique.
   sources:
-  - Transcription du chapitre 5 ; archives notariales à consulter.
+  - Transcription du chapitre 5 ; archives notariales et documents fonciers à consulter.
 - terme: Négremont
   nature: toponyme
-  origine_proposee: Interprétation proposée comme « mont noir », avec un premier élément apparenté à l'occitan
-    negre (« noir ») et mont.
+  origine_proposee: Nom composé d'un élément apparenté à l'ancien occitan negre, issu du latin niger,
+    « noir », et de mont. La forme ancienne Nigromonte, attestée en 1382, soutient l'interprétation «
+    mont noir ».
   chapitres:
   - 5
-  niveau_confiance: 4
-  statut: etymologie_documentee_a_recontroler
-  remarque: Vérifier la forme ancienne et l'analyse dans l'ouvrage de référence.
+  niveau_confiance: 5
+  statut: etymologie_documentee
+  remarque: L'interprétation est étayée par la forme ancienne. Relever la page exacte de l'ouvrage de
+    référence dans l'exemplaire consulté.
   sources:
-  - Ernest Nègre, Les noms de lieux du Tarn, 1954.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Négremont ; forme Nigromonte (1382).
 - terme: Nougaret
   nature: toponyme
-  origine_proposee: Rapprochement possible avec la famille occitane de noguièr (« noyer ») et des formes
-    désignant un lieu planté de noyers.
+  origine_proposee: Nom pouvant appartenir à la famille lexicale occitane de noguièr, « noyer », et évoquer
+    un lieu planté de noyers. La formation exacte du nom n'est pas établie.
   chapitres:
   - 5
   - 6
   niveau_confiance: 2
   statut: hypothese_a_documenter
-  remarque: Le rapprochement lexical ne prouve pas l'origine du lieu précis ; rechercher les formes anciennes
-    de Nougaret.
+  remarque: Le rapprochement lexical ne suffit pas à démontrer l'origine du lieu précis. Rechercher les
+    formes anciennes et vérifier la formation du suffixe.
   sources:
-  - Frédéric Mistral, Lou Tresor dóu Felibrige, entrée nogaret ; référence à contrôler.
+  - Frédéric Mistral, Lou Tresor dóu Felibrige, entrée noguié / nogaret ; référence et graphie exacte
+    à contrôler.
 - terme: Outiguet / Ourtiguet
   nature: toponyme
-  origine_proposee: Rapprochement proposé avec l'occitan ortiga, « ortie », et un suffixe diminutif ou
-    collectif.
+  origine_proposee: Rattaché à l'occitan ortiga, « ortie ». Ernest Nègre interprète Ourtiguet, nom de
+    Notre-Dame d'Ourtiguet à Paulinet, comme un diminutif de ce terme. La forme Outiguet rencontrée dans
+    le document pourrait en être une variante.
   chapitres:
   - 5
-  niveau_confiance: 3
-  statut: variante_graphique_a_verifier
-  remarque: Le texte porte Outiguet ; une forme Ourtiguet est également signalée. Vérifier les graphies
-    anciennes et l'identité du lieu.
+  niveau_confiance: 4
+  statut: variante_graphique_a_confirmer
+  remarque: Le rapprochement est documenté pour Ourtiguet. L'identité du lieu et le lien entre les graphies
+    Outiguet et Ourtiguet doivent être confirmés par les attestations historiques.
   sources:
-  - Ernest Nègre, Les noms de lieux du Tarn, 1954 ; entrée à retrouver.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrée Notre-Dame d'Ourtiguet (Paulinet) ; interprétation
+    par ortiga, « ortie ».
 - terme: Parrot
   nature: toponyme
   origine_proposee: ''
@@ -176,18 +219,24 @@ entrees:
   - 5
   niveau_confiance: 0
   statut: non_elucide
-  remarque: Employé comme repère pour situer Malagousse ; aucune origine n'est établie ici.
+  remarque: Le nom sert de repère géographique pour situer Malagousse dans le dossier. Aucune forme ancienne
+    ni explication linguistique vérifiable n'est actuellement disponible.
+  sources: []
 - terme: Peyre-Augé
   nature: toponyme
-  origine_proposee: Le premier élément Peyre peut être rapproché de l'occitan peira, « pierre ». Le second
-    élément Augé reste inexpliqué.
+  origine_proposee: Nom composé dont le premier élément Peyre se rattache probablement à l'occitan peira,
+    « pierre ». Le second élément Augé n'est pas expliqué ; il pourrait correspondre à un nom de personne
+    ou à une forme ancienne dont l'évolution reste à établir.
   chapitres:
   - 2
-  niveau_confiance: 2
+  niveau_confiance: 3
   statut: analyse_partielle
-  remarque: Ne pas étendre l'explication de Peyre à l'ensemble du composé sans formes anciennes.
+  remarque: Ne pas étendre l'explication de Peyre à l'ensemble du composé. L'origine d'Augé reste inconnue
+    en l'absence de formes anciennes suffisamment probantes.
   sources:
   - Transcription du chapitre 2 ; formes anciennes à rechercher.
+  - Ernest Nègre, Les noms de lieux du Tarn, 1954, entrées formées sur peira ; rapprochement lexical à
+    contrôler.
 - terme: Roqueclouscade
   analyse: roque + élément final non assuré
   commentaire: Nom probablement construit sur roque (« roche ») ; le second élément demande une attestation.
@@ -197,12 +246,14 @@ entrees:
   commentaire: La forme évoque une base rocheuse, mais l'analyse du nom reste incertaine.
   statut: a_verifier
 - terme: Rouquet négré
-  analyse: rouquet + négré (hypothèse)
-  commentaire: Le texte ne donne pas de traduction ; ne pas conclure sur l'origine exacte.
+  analyse: rouquet (petit rocher) + négré (noir)
+  commentaire: Rapprochement plausible avec un diminutif de roc et l'adjectif occitan negré (« noir »).
+    À confirmer par la forme locale et la nature du terrain.
   statut: a_verifier
 - terme: Roquepisse
-  analyse: roque + pisse
-  commentaire: Nom imagé évoquant une roche d'où l'eau s'écoule ; lecture descriptive probable, à confirmer.
+  analyse: roque + pisse (hypothèse descriptive)
+  commentaire: Peut évoquer un rocher d'où l'eau s'écoule ou une roche suintante. Cette lecture doit être
+    confrontée à la configuration du lieu et aux formes anciennes ; elle n'est pas démontrée.
   statut: a_verifier
 - terme: Puech de la guilhe
   analyse: puech + guilhe
@@ -210,8 +261,9 @@ entrees:
     de l'auteur.
   statut: a_verifier
 - terme: Roc pounchut
-  analyse: roc + pounchut
-  commentaire: « Rocher pointu » selon le sens proposé dans le texte.
+  analyse: ròc + ponchut (rocher pointu)
+  commentaire: 'Lecture descriptive cohérente : ponchut signifie « pointu ». La graphie exacte et la prononciation
+    locale restent à conserver ou vérifier à partir des sources.'
   statut: a_verifier
 - terme: Roque agude / Rochegude
   analyse: roque + agude
@@ -224,8 +276,10 @@ entrees:
     non démontrée.
   statut: a_verifier
 - terme: Lou Pausadou
-  analyse: pausadou (hypothèse)
-  commentaire: Le chapitre suggère un lieu de repos ; étymologie non confirmée.
+  analyse: pausador / pausadou (lieu de repos)
+  commentaire: Désigne vraisemblablement un lieu de repos ; le terme peut notamment s'appliquer à un endroit
+    où l'on fait reposer les troupeaux. « Reposoir » est une traduction possible, mais « lieu de repos
+    » est plus prudent.
   statut: a_verifier
 - terme: Las Couffines
   analyse: origine incertaine
@@ -233,26 +287,31 @@ entrees:
     étymologie établie.
   statut: a_verifier
 - terme: La Fanguezié / Fangouze
-  analyse: famille lexicale liée à la fange (hypothèse)
-  commentaire: Le chapitre propose un sens boueux ; origine et forme locale à vérifier.
+  analyse: famille lexicale liée à fanga (boue, fange)
+  commentaire: Le rapprochement avec le radical occitan fanga (« boue, fange ») est plausible. La formation
+    de Fanguezié et l'alternance avec Fangouze restent à expliquer à partir des formes anciennes et de
+    la prononciation locale.
   statut: a_verifier
 - terme: Piquo mouro, piquo souquo, Piquo talen
   analyse: expression non élucidée
   commentaire: Interprétation impossible à fixer à partir du seul passage.
   statut: a_verifier
 - terme: Milho po
-  analyse: milho + po (analyse proposée)
-  commentaire: Le chapitre donne « pain noir », mais la segmentation et le sens des éléments restent à
-    vérifier.
+  analyse: rapprochement possible avec milh (maïs) et pan (pain)
+  commentaire: La lecture « pain de maïs » est envisageable si la segmentation et les formes locales correspondent
+    bien à milh + pan. La graphie transmise ne permet pas de tenir cette analyse pour certaine ; l'interprétation
+    « meilleur pain » n'est pas retenue faute d'appui.
   statut: a_verifier
 - terme: Douzil
-  analyse: forme lexicale à préciser
-  commentaire: Le jeu de mots avec un ivrogne est humoristique ; l'origine du nom n'est pas établie.
-  statut: a_verifier
+  analyse: rapprochement possible avec un ancien terme désignant une source
+  commentaire: Piste lexicale à examiner, mais l'équivalence avec « source » n'est pas établie pour ce
+    lieu-dit. Ne pas confondre sans preuve avec le français douzil, terme lié au tonneau.
+  statut: non_resolu
 - terme: Tiro Cambo
-  analyse: tiro + cambo (analyse possible)
-  commentaire: Lecture littérale possible, mais le sens toponymique reste incertain.
-  statut: a_verifier
+  analyse: segmentation tiro + cambo (hypothèse)
+  commentaire: L'interprétation populaire « tire-jambe », évoquant un passage fatigant ou difficile, est
+    possible mais reste non démontrée. La segmentation et le sens des deux éléments doivent être vérifiés.
+  statut: non_resolu
 - terme: Croix haute / Croix longue / Croix neuve
   analyse: désignations descriptives françaises
   commentaire: Noms liés à des croix ou repères religieux ; pas d'étymologie particulière établie.
@@ -266,8 +325,9 @@ entrees:
   commentaire: Nom composé descriptif ; le sens historique de « garde » n'est pas précisé.
   statut: a_verifier
 - terme: Lou prat de la gleye
-  analyse: prat + gleye
-  commentaire: « Pré de l'église » selon les éléments lexicaux du chapitre.
+  analyse: prat (pré) + gleye (église)
+  commentaire: 'Lecture occitane cohérente : « le pré de l''église ». Conserver la graphie gleye du document
+    comme forme locale transmise, sans la normaliser sans attestation.'
   statut: a_verifier
 - terme: jardin et terre du purgatoire
   analyse: désignation religieuse
@@ -288,9 +348,10 @@ entrees:
   commentaire: Le chapitre propose un lien avec les feux de la Saint-Jean ; hypothèse à vérifier.
   statut: a_verifier
 - terme: L'espital / l'espitaleyre / Rèc de l'Espital
-  analyse: famille de espital
-  commentaire: Noms associés à l'hôpital ou à ses dépendances selon le chapitre ; ne prouvent pas à eux
-    seuls une présence hospitalière.
+  analyse: espital (hôpital) et formes dérivées
+  commentaire: Espital correspond à « hôpital ». Les noms peuvent renvoyer à un établissement, à ses dépendances
+    ou à un lieu qui en garde le souvenir ; ils ne prouvent pas à eux seuls l'existence d'un hôpital sur
+    place.
   statut: a_verifier
 - terme: La Fon de Carmé
   analyse: fon + Carmé
@@ -330,7 +391,8 @@ entrees:
   statut: a_verifier
 - terme: Lou Paysan
   analyse: lou + paysan
-  commentaire: Surnom signifiant « le paysan ».
+  commentaire: Désignation transparente signifiant « le paysan ». Il peut s'agir d'un surnom ou d'un nom
+    de personne devenu nom de lieu ; le contexte documentaire doit permettre de trancher.
   statut: a_verifier
 - terme: Mariette
   analyse: origine incertaine
@@ -380,9 +442,10 @@ entrees:
   commentaire: Le chapitre y signale un four commun avec les habitants du Masnau.
   statut: a_verifier
 - terme: Masnau
-  analyse: mas + élément final non analysé (hypothèse à ne pas retenir sans preuve)
-  commentaire: Le nom est cité comme lieu de résidence des usagers du four commun ; aucune étymologie
-    n'est fournie.
+  analyse: mas + nau (mas neuf)
+  commentaire: Rapprochement plausible avec mas (« ferme, domaine, habitation rurale ») et nau (« neuf,
+    nouveau »). À confirmer par les formes anciennes, car la graphie actuelle ne suffit pas à démontrer
+    la segmentation.
   statut: a_verifier
 - terme: Milharié
   analyse: origine non établie
@@ -443,9 +506,9 @@ entrees:
   commentaire: Nom de tènement cité à Alban ; aucune explication fournie.
   statut: a_verifier
 - terme: Balmette
-  analyse: diminutif possible de balma (abri sous roche / grotte)
-  commentaire: Rapprochement toponymique possible, mais non démontré par le passage. À vérifier sur le
-    terrain et dans les formes anciennes.
+  analyse: diminutif de balma (abri sous roche / grotte)
+  commentaire: 'Rapprochement toponymique plausible : balma désigne un abri sous roche ou une grotte ;
+    la forme diminutive est cohérente. À confirmer par les formes anciennes et l''examen du lieu.'
   statut: a_verifier
 - terme: Mouline Bergan
   analyse: mouline + Bergan (élément final non expliqué)
@@ -458,20 +521,27 @@ entrees:
   chapitres:
   - 37
   statut: à_verifier
-  remarque: Le rapprochement est suggéré par le texte (« bruyère (le Brugos) »), mais l'étymologie n'est pas démontrée.
+  remarque: Le rapprochement est suggéré par le texte (« bruyère (le Brugos) »), mais l'étymologie n'est
+    pas démontrée.
 - terme: Ginestous
   definition: Nom de lieu rapproché par l'auteur du genêt.
   domaine: Toponymie
   chapitres:
   - 37
-  statut: à_verifier
-  remarque: Le rapprochement est suggéré par le texte (« genêt (Ginestous) »), sans démonstration étymologique.
+  statut: hypothese_a_documenter
+  remarque: Le rapprochement lexical est plausible, mais les formes anciennes du Ginestous d'Alban restent
+    à rechercher. Une origine anthroponymique ne peut être écartée en l'état des connaissances. Ne pas
+    confondre la mention du hameau dans les documents administratifs avec une preuve étymologique.
+  origine_proposee: Nom pouvant être rapproché de l'occitan ginèsta, « genêt », avec une formation évoquant
+    un lieu où cet arbuste abonde.
+  niveau_confiance: 2
+  sources: *id001
 - terme: Boucaillou
-  definition: Élément du nom de lieu « lou piots del Boucaillou », que l'auteur rapproche du « petit bouc » dans
-    sa note.
+  definition: Élément du nom de lieu « lou piots del Boucaillou », pouvant être rapproché de boc (bouc)
+    avec une formation diminutive.
   domaine: Toponymie
   chapitres:
   - 37
-  statut: non_resolu
-  remarque: La traduction donnée dans le chapitre hésite entre « puits » et « colline » pour le premier élément
-    ; l'analyse du composé reste à établir.
+  statut: a_verifier
+  remarque: Hypothèse plausible, mais la formation exacte du nom et son rapport avec le sens de « petit
+    bouc » restent à confirmer. La traduction du premier élément du composé est elle aussi incertaine.
